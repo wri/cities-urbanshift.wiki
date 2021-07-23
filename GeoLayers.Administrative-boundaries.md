@@ -21,6 +21,11 @@ The geoBoundaries solution provides a complete database for extracting the admin
 
 ## Data extraction process
 
+<p align="center">
+   <img src="https://raw.githubusercontent.com/wri/cities-urbanshift/main/geospatial-layers/imgs/Workflow-Administrative-boundaries.png" />
+</p>
+
+
 - Download the geoBoundaries database *(version 3_0_0)* for  the whole countries containing UrbanShift cities (`ARG`, `BRA`, `CHN`, `COL`, `CRI`, `ETH`, `IDN`, `IND`, `KEN`, `MAR`, `MEX`, `RWA`, `SLE`, `TUR`, `UGA`) in Google Earth Engine assets ([Link to the Asset](
 https://code.earthengine.google.com/?asset=projects/wri-datalab/geoBoundaries/v3_0_0))
 - Build a java library *(cities360)* enabling the extraction of the different administrative boundaries for a list of cities. ([Link to use GEE script using cities360](https://code.earthengine.google.com/8bfe634945b5d6bff54101c513155174))
