@@ -2,6 +2,10 @@
 
 The administrative boundaries are legally documented and attributed jurisdictional boundaries. They define the rights, responsibilities, and interests on the land. They provide a sub-division of the world into different entities at multiple levels: national and subnational. 
 
+We need administrative boundaries at multiple levels for every UrbanShift city in order to:
+- Extract data layers from global datasets based on the geographical extent of the city
+- Provide indicators aggregated at different geographical entities inside the city
+
 # Data sources
 
 | Data source | Description | 
