@@ -1,1 +1,2 @@
-Welcome to the cities-urbanshift wiki!
+Welcome to the UrbanShift wiki!
+(work in progress!)
