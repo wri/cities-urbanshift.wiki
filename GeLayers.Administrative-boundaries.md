@@ -18,3 +18,15 @@ Two datasources have identified to extrat the administrative boundaries of Urban
 The geoBoundaries solution provides a complete database for extracting the administrative boundaries needed for UrbanShift by download or by querying their API. You can find here an [exploratory report](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/scripts/administrative-boundaries/explore-data-source.md) describing the content of this database and the method to extract the geojson files corresponding to administrative boundaries.
 
 # UrbanShift Administrative boundaries
+
+## Data extraction process
+
+- Download the geoBoundaries database *(version 3_0_0)* for  the whole countries containing UrbanShift cities (`ARG`, `BRA`, `CHN`, `COL`, `CRI`, `ETH`, `IDN`, `IND`, `KEN`, `MAR`, `MEX`, `RWA`, `SLE`, `TUR`, `UGA`) in Google Earth Engine assets ([Link to the Asset](
+https://code.earthengine.google.com/?asset=projects/wri-datalab/geoBoundaries/v3_0_0))
+- Build a java library *(cities360)* enabling the extraction of the different administrative boundaries for a list of cities. ([Link to use GEE script using cities360](https://code.earthengine.google.com/8bfe634945b5d6bff54101c513155174))
+- Extract administrative boundaries of UrbanShift cities and store geojson files in ..  ([Link to use GEE script using cities360](https://code.earthengine.google.com/8bfe634945b5d6bff54101c513155174))
+
+## cities360
+
+- Description of how the library works
+- Description of the output data
