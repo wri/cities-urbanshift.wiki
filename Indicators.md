@@ -5,7 +5,7 @@ The baseline indicators consists of a list of metrics computed for all UrbanShif
 - GHG emissions
 - Biodiversity
 
-# indicators description
+# Indicators description
 
 | Theme | Indicator name | Calculation metric | Datasets | Scripts |
 | ----- |  ----- | ----- | -----  | ----- |
