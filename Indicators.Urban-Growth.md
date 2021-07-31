@@ -5,8 +5,10 @@ This indicator is intended to use available global gridded datasets to provide e
 # Data sources
 
 The script can make use of any combination of a raster population and raster urbanized/impervious/developed land dataset of sufficient resolution for the area of interest. Globally gridded datasets will allow for calculations anywhere in the world, but more localized raster datasets will also work. The script is enabled to make use of global datasets available in the Earth Engine Catalog. 
+
 For population:
 * WorldPop Global Project Population Data: Estimated Residential Population per 100x100m Grid Square https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop 
+
 For urbanized area:
 * GHSL: Global Human Settlement Layers, Built-Up Grid 1975-1990-2000-2015 (P2016) https://developers.google.com/earth-engine/datasets/catalog/JRC_GHSL_P2016_BUILT_LDSMT_GLOBE_V1
 * Tsinghua FROM-GLC year of change to impervious surface https://developers.google.com/earth-engine/datasets/catalog/Tsinghua_FROM-GLC_GAIA_v10
