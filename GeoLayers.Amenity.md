@@ -15,12 +15,31 @@ OpenStreetMap's [free tagging system](https://wiki.openstreetmap.org/wiki/Tags) 
 
 ## Features categories
 
-| key | values | description page |
-|---- | ---- | ---- |
-| aerialway | `cable_car`, `gondola` , `station`... | [aerialway  tags](https://wiki.openstreetmap.org/wiki/Aerialway) |
-| aeroway| `aerodrome`, `gate` , `terminal`... | [aeroway tags](https://wiki.openstreetmap.org/wiki/Key%3Aaeroway) |
-| amenity | `bar`, `cafe` , `fast_food`, `restaurant`, `college`, `school`, `university`, `bus_station`, `parking`, `bank`, `hospital`, `cinema`... | [amenity tags](https://wiki.openstreetmap.org/wiki/Key:amenity) |
-| barrier| `city_wall`, `wall`, `border_control`.... | [barrier tags](https://wiki.openstreetmap.org/wiki/Key%3Abarrier) |
-| boundary| `administrative`, `hazard`, `national_park` .. | [boundary tags](https://wiki.openstreetmap.org/wiki/Key:boundary) |
-| building | `apartments`, `hotel`, `residential`, `commercial`, `retail`, `church`, `hospital`, `train_station` .. | [building tags](https://wiki.openstreetmap.org/wiki/Key:building) |
-
+| key | values | description |description page |
+|---- | ---- | ---- |---- |
+| aerialway | `cable_car`, `gondola` , `station`... |  |[aerialway  tags](https://wiki.openstreetmap.org/wiki/Aerialway) | 
+| aeroway| `aerodrome`, `gate` , `terminal`... |  |[aeroway tags](https://wiki.openstreetmap.org/wiki/Key%3Aaeroway) | 
+| amenity | `bar`, `cafe` , `fast_food`, `restaurant`, `college`, `school`, `university`, `bus_station`, `parking`, `bank`, `hospital`, `cinema`... |  |[amenity tags](https://wiki.openstreetmap.org/wiki/Key:amenity) |  
+| barrier| `city_wall`, `wall`, `border_control`.... | |[barrier tags](https://wiki.openstreetmap.org/wiki/Key%3Abarrier) | 
+| boundary| `administrative`, `hazard`, `national_park` .. | |[boundary tags](https://wiki.openstreetmap.org/wiki/Key:boundary) |
+| building | `apartments`, `hotel`, `residential`, `commercial`, `retail`, `church`, `hospital`, `train_station` .. | |[building tags](https://wiki.openstreetmap.org/wiki/Key:building) |
+| craft | `agricultural_engines`, `carpenter`, `door_construction`, `electrician`, `distillery`, `upholsterer`... | This is used as a place that produces or processes customised goods. | [craft tags](https://wiki.openstreetmap.org/wiki/Key%3Acraft) |
+| emergency| `ambulance_station`, `emergency_ward_entrance`, `assembly_point`... | This is used to describe the location of emergency facilities and equipment. | [emergency tags](https://wiki.openstreetmap.org/wiki/Key:emergency) |
+| geological| `volcanic_vent`, `outcrop`... | This is used to describe the geological makeup of an area. | [geological tags](https://wiki.openstreetmap.org/wiki/Key%3Ageological) |
+| healthcare| `hospice`, `nurse`, `vaccination_centre`, `rehabilitation`... | Healthcare services are delivered by a variety of different professionals in different types of facilities. | [healthcare tags](https://wiki.openstreetmap.org/wiki/Healthcare) |
+| highway | `motorway`, `residential`, `primary`, `secondary`, `road`, `busway`... | This is used to describe roads and footpaths. | [highway tags](https://wiki.openstreetmap.org/wiki/Highways) |
+| cycleway | `lane`, `share_busway`, `shared_lane`... | This is used to describe roads and footpaths. | [cycleway tags](https://wiki.openstreetmap.org/wiki/Key:cycleway) |
+| historic | `aqueduct`, `building`, `castle`, `monument`, `monastery`... | This is used to describe various historic places.  | [historic tags](https://wiki.openstreetmap.org/wiki/Key%3Ahistoric) |
+| landuse| `commercial`, `education`, `residential`, `farmyard`, `forest`, `port`, `religious`... | This is used to describe the purpose for which an area of land is being used.  | [landuse tags](https://wiki.openstreetmap.org/wiki/Key:landuse) |
+| leisure| `beach_resort`, `fitness_centre`, `park`, `stadium`, `swimming_pool`... | This is used to tag leisure and sports facilities.  | [leisure tags](https://wiki.openstreetmap.org/wiki/Key%3Aleisure) |
+| military| `bunker`, `office`, `training_area`... | This is used for facilities and on land used by the military.  | [military tags](https://wiki.openstreetmap.org/wiki/Key%3Amilitary) |
+| natural| `wood`, `tree_row`, `tree`, `beach`, `volcano`... | This is used to describe natural and physical land features. | [natural tags](https://wiki.openstreetmap.org/wiki/Key%3Anatural) |
+| office | `accountant`, `architect`, `association`, `company`, `government`... | This is used to describe natural and physical land features. | [office	tags](https://wiki.openstreetmap.org/wiki/Key%3Aoffice) |
+| place| `country`, `state`, `district`, `county`, `municipality`, `village`, `sea`, `island`, `square`... | This is used mainly to give details about settlements.  | [place tags](https://wiki.openstreetmap.org/wiki/Key%3Aplace) |
+| power	| `converter`, `generator`, `plant`, `terminal`... | These are used to map electrical power generation and distributions systems.  | [power	tags](https://wiki.openstreetmap.org/wiki/Key%3Apower) |
+| public_transport | `stop_position`, `platform`, `stop_area`... | This is used for features related to public transport. For example: railway stations, bus stops and services.  | [public_transport tags](https://wiki.openstreetmap.org/wiki/Key%3Apublic_transport) |
+| route| `bicycle`, `bus`, `hiking`, `road`, `tram`, `subway`... | This is used to describe routes of all different kinds.  | [route tags](https://wiki.openstreetmap.org/wiki/Key:route) |
+| shop| `butcher`, `beverages`, `tea`, `mall`, `supermarket`, `shoes`... | The shop tag is used as a place of business that has stocked goods for sale. | [shop tags](https://wiki.openstreetmap.org/wiki/Key:shop) |
+| sport| `basketball`, `boxing`, `climbing`, `fitness`, `judo`, `skiing`... | This is used to provide information about which sports are placed on a facility such as a pitch or stadium | [sport tags](https://wiki.openstreetmap.org/wiki/Key%3Asport) |
+| telecom | `exchange`, `distribution_point`, `data_center`... | These are used to map telecommunication systems. | [telecom tags](https://wiki.openstreetmap.org/wiki/Key%3Atelecom) |
+| tourism| `aquarium`, `camp_site`, `hostel`, `hotel`, `zoo`... | This is used to map places and things of specific interest to tourists. | [tourism tags](https://wiki.openstreetmap.org/wiki/Key%3Atelecom) |
