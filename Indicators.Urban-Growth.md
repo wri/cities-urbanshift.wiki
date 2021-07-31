@@ -4,7 +4,7 @@ This indicator is intended to use available global gridded datasets to provide e
 
 # Data sources
 
-The script can make use of any combination of a raster population and raster urbanized/impervious/developed land dataset of sufficient resolution for the area of interest. Globally gridded datasets will allow for calculations anywhere in the world, but more localized raster datasets will also work. The script is enabled to make use of global datasets available in the Earth Engine Catalog. 
+The script can make use of any combination of a raster population and raster urbanized/impervious/developed land dataset of sufficient resolution for the area of interest, and a time series available both population and land area for comparable years. Globally gridded datasets will allow for calculations anywhere in the world, but more localized raster datasets will also work. The script is enabled to make use of global datasets available in the Earth Engine Catalog by default. 
 
 For population:
 * WorldPop Global Project Population Data: Estimated Residential Population per 100x100m Grid Square https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop 
