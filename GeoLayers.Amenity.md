@@ -2,7 +2,12 @@
 
 Amenity data represents physical features on the ground with their corresponding geographic attributes. These data are useful for assessing for example sectors exposure to natural hazards.
 
-# OpenStreetMap features
+| Data source | Description |
+| ------- | ------- | 
+| OpenStreetMap | OSM provides free access to amenities data by the mean of a specific API (Overpass API) | 
+| Google Places | Google Map provides paying access to amenities data by the mean of a specific API (Googles Places API) | 
+
+# OpenStreetMap data
 
 OpenStreetMap (OSM) provides a free access to the different geographical features mapped by OSM contributors. The physical features are represented using tags attached to its basic data structures: 
 - nodes: defining points in space
@@ -43,3 +48,5 @@ OpenStreetMap's [free tagging system](https://wiki.openstreetmap.org/wiki/Tags) 
 | sport| `basketball`, `boxing`, `climbing`, `fitness`, `judo`, `skiing`... | This is used to provide information about which sports are placed on a facility such as a pitch or stadium | [sport tags](https://wiki.openstreetmap.org/wiki/Key%3Asport) |
 | telecom | `exchange`, `distribution_point`, `data_center`... | These are used to map telecommunication systems. | [telecom tags](https://wiki.openstreetmap.org/wiki/Key%3Atelecom) |
 | tourism| `aquarium`, `camp_site`, `hostel`, `hotel`, `zoo`... | This is used to map places and things of specific interest to tourists. | [tourism tags](https://wiki.openstreetmap.org/wiki/Key%3Atelecom) |
+
+## Using the Overpass API
