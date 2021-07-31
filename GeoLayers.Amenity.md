@@ -17,12 +17,12 @@ OpenStreetMap's [free tagging system](https://wiki.openstreetmap.org/wiki/Tags) 
 
 | key | values | description |description page |
 |---- | ---- | ---- |---- |
-| aerialway | `cable_car`, `gondola` , `station`... |  |[aerialway  tags](https://wiki.openstreetmap.org/wiki/Aerialway) | 
-| aeroway| `aerodrome`, `gate` , `terminal`... |  |[aeroway tags](https://wiki.openstreetmap.org/wiki/Key%3Aaeroway) | 
-| amenity | `bar`, `cafe` , `fast_food`, `restaurant`, `college`, `school`, `university`, `bus_station`, `parking`, `bank`, `hospital`, `cinema`... |  |[amenity tags](https://wiki.openstreetmap.org/wiki/Key:amenity) |  
-| barrier| `city_wall`, `wall`, `border_control`.... | |[barrier tags](https://wiki.openstreetmap.org/wiki/Key%3Abarrier) | 
-| boundary| `administrative`, `hazard`, `national_park` .. | |[boundary tags](https://wiki.openstreetmap.org/wiki/Key:boundary) |
-| building | `apartments`, `hotel`, `residential`, `commercial`, `retail`, `church`, `hospital`, `train_station` .. | |[building tags](https://wiki.openstreetmap.org/wiki/Key:building) |
+| aerialway | `cable_car`, `gondola` , `station`... | This is used to tag different forms of transportation for people or goods by using aerial wires. |[aerialway  tags](https://wiki.openstreetmap.org/wiki/Aerialway) | 
+| aeroway| `aerodrome`, `gate` , `terminal`... | These are mainly related to aerodromes, airfields other ground facilities that support the operation of airplanes and helicopters.  |[aeroway tags](https://wiki.openstreetmap.org/wiki/Key%3Aaeroway) | 
+| amenity | `bar`, `cafe` , `fast_food`, `restaurant`, `college`, `school`, `university`, `bus_station`, `parking`, `bank`, `hospital`, `cinema`... | Used to map facilities used by visitors and residents. |[amenity tags](https://wiki.openstreetmap.org/wiki/Key:amenity) |  
+| barrier| `city_wall`, `wall`, `border_control`.... | These are used to describe barriers and obstacles that are usually involved by traveling.|[barrier tags](https://wiki.openstreetmap.org/wiki/Key%3Abarrier) | 
+| boundary| `administrative`, `hazard`, `national_park` .. | These are used to describe administrative and other boundaries.|[boundary tags](https://wiki.openstreetmap.org/wiki/Key:boundary) |
+| building | `apartments`, `hotel`, `residential`, `commercial`, `retail`, `church`, `hospital`, `train_station` .. | This is used to identify individual buildings or groups of connected buildings.|[building tags](https://wiki.openstreetmap.org/wiki/Key:building) |
 | craft | `agricultural_engines`, `carpenter`, `door_construction`, `electrician`, `distillery`, `upholsterer`... | This is used as a place that produces or processes customised goods. | [craft tags](https://wiki.openstreetmap.org/wiki/Key%3Acraft) |
 | emergency| `ambulance_station`, `emergency_ward_entrance`, `assembly_point`... | This is used to describe the location of emergency facilities and equipment. | [emergency tags](https://wiki.openstreetmap.org/wiki/Key:emergency) |
 | geological| `volcanic_vent`, `outcrop`... | This is used to describe the geological makeup of an area. | [geological tags](https://wiki.openstreetmap.org/wiki/Key%3Ageological) |
