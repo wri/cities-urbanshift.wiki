@@ -1,3 +1,9 @@
+- [Introduction](#introduction)
+- [OpenStreetMap data](#openstreetmap-data)
+  * [Features categories](#features-categories)
+  * [Using the Overpass API](#using-the-overpass-api)
+
+
 # Introduction
 
 Amenity data represents physical features on the ground with their corresponding geographic attributes. These data are useful for assessing for example sectors exposure to natural hazards.
