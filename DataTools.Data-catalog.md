@@ -1,3 +1,15 @@
+- [Definition](#definition)
+- [Tools](#tools)
+- [Technical components](#technical-components)
+  * [Data model](#data-model)
+    + [datasets](#datasets)
+      - [Properties](#properties)
+      - [Example](#example)
+    + [fields](#fields)
+      - [properties](#properties)
+      - [example](#example)
+  * [Metadata referencing process](#metadata-referencing-process)
+
 # Definition
 
 A data catalog is a tool for listing, classifying, documenting and sharing available data sources. It is a **metadata registry** for describing the different datasets used and generated within UrbanShift project. A data catalog is an essential tool for setting up a data governance.
