@@ -1,3 +1,11 @@
+- [Definition](#definition)
+- [Data sources](#data-sources)
+  * [OpenStreetMap data](#openstreetmap-data)
+    + [Data model](#data-model)
+  * [Features categories](#features-categories)
+    + [Using the Overpass API](#using-the-overpass-api)
+- [Data extraction](#data-extraction)
+- [Amenity data model](#amenity-data-model)
 
 # Definition
 
