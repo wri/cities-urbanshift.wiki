@@ -68,7 +68,7 @@ The Urbanshift data catalog data model can is composed of two files:
 
 
 
-The dataset properties are store as a json file containing an array of the different datasets referenced within the data catalog:
+The dataset properties are stored as a json file containing an array of the different datasets referenced within the data catalog:
 
 ```json
 {
@@ -141,7 +141,7 @@ The following example presents the properties of the amenity datasets:
 | description | A complete description of the field | |
 | objectType | It refers to the referenced dataset type containing the field | `amenity`, `population` |
 
-These information are stored in a json file with an array listig the referenced fields:
+These information are stored as a json file with an array listing the referenced fields in an array structure:
 
 ```json
 {
