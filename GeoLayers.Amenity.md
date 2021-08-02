@@ -2,7 +2,7 @@
 - [Data sources](#data-sources)
   * [OpenStreetMap data](#openstreetmap-data)
     + [Data model](#data-model)
-  * [Features categories](#features-categories)
+    + [Features categories](#features-categories)
     + [Using the Overpass API](#using-the-overpass-api)
 - [Data extraction](#data-extraction)
 - [Amenity data model](#amenity-data-model)
@@ -30,7 +30,7 @@ For more details about OSM data structure, please refer to the [OSM Elements pag
 
 OpenStreetMap's [free tagging system](https://wiki.openstreetmap.org/wiki/Tags) allows the map to include an unlimited number of attributes describing each feature. These tags are represented in *key: value* structure. The *key*, is used to describe a topic, category, or type of feature (e.g., highway or name). The *value* provides detail for the key-specified feature. For example, school features can be tagged with `key = amenity and value = school`. 
 
-## Features categories
+### Features categories
 
 | key | values | description |description page |
 |---- | ---- | ---- |---- |
