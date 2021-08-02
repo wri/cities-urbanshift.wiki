@@ -34,15 +34,21 @@ The Urbanshift data catalog data model can is composed of two files:
 | name | A human readable title of the dataset | |
 | objectType | The object referenced by the dataset | `administrative-boundaries`, `amenity`, `population `|
 | format | A string specifying the format of the dataset | `csv`, `geojson`, `json`|
-| datasource | The names of the datasources used for generating the dataset| `OSM, `geoBoundaries`, `WorldPop`|
+| dataSource | The names of the data sources used for generating the dataset| `OSM`, `geoBoundaries`, `WorldPop`...|
+| dataProvider | The names of organism providing the dataset | `WRI`, `NASA`, `OSM`...|
 | description | A description for the dataset | |
+| spatialAggregation| The spatial aggregation of the dataset|  `city`, `country`, `census region`...|
+| temporalAggregation| The temporal aggregation of the dataset|  `yearly`, `monthly`, `daily`...|
 | projectName | A name of the project considered for the use of the dataset | `urbanshift`, `deepdive`, `data-portal`|
 | tags | A list of tags that can be used for searching the dataset | `administrative-boundaries`, `urbanshift`, `geojson`...|
 | storageArea | A name of the area where the dataset is stored  | `github`, `GEE assets`, `GCS`...|
 | storagePath | A complete path to access to dataset  | `https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop`|
 | creationDate | A date of the creation of the dataset  | |
 | lastUpdate| A date of the last update of the dataset  | |
+| updateFrequency |  The frequency of dataset updates |  `yearly`, `quarterly`, `monthly`, `daily`... |
 | contactInfo |   | |
+| license |  The license category for the use of the dataset | |
+
 
 
 The dataset properties are store as a json file containing an array of the different datasets referenced within the data catalog:
