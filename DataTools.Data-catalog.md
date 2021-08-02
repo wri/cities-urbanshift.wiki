@@ -16,6 +16,11 @@ A data catalog may provide multiple features:
 
 There are several tools that can be used for developing a data catalog: Arcgis Hub, GeoNode, CKAN, Google Data Catalog, AWS Glue Data Catalog, CartoDB Data catalog...
 
+Examples of spatial data catalogs:
+- [Carto spatial data catalog](https://carto.com/spatial-data-catalog/)
+- [Google Earth Engine Data Catalog](https://developers.google.com/earth-engine/datasets)
+- [ArcGis Hub](https://hub.arcgis.com/search)
+
 # Technical components
 
 ## Data model
