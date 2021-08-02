@@ -52,25 +52,24 @@ The dataset properties are store as a json file containing an array of the diffe
 
   "dataset": [
     {
-      "id": "A unique identifier of the dataset",
-      "name": "A nicer human readable title of the dataset",
-      "ObjectType": "The object referenced by the dataset (e.g. administrative-boundaries, amenity, population)",
-      "format": "A string specifying a format (e.g. csv, geojson, json)",
-      "description": "A description for the dataset",
-	  "projectName": "A name of the project considered for the use of the dataset",
-	  "tags": "A list of tags that can be used for searching the dataset",
-	  "storagePath": "A path to access to dataset",
-	  "storageArea": "A name of the area where the dataset is stored (e.g. github, GEE assets)",
-	  "creationDate": "A date of the creation of the dataset",
-	  "LastUpdate": "A date of the last update of the dataset"
+      "id": "The identifier of dataset 1",
+      "name": "The name of dataset 1",
+      "ObjectType": "The object type of dataset 1",
+      "description": "A description for the dataset 1",
+      "projectName": "A name of the project considered for the use of the dataset 1",
+      "tags": "A list of tags that can be used for searching the dataset 1",
+      "storagePath": "A path to access to dataset 1",
+      "storageArea": "A name of the area where the dataset 1 is stored",
+      "creationDate": "A date of the creation of the dataset 1",
+      "LastUpdate": "A date of the last update of the dataset 1"
     },
    {
-      "id": "A unique identifier of the dataset",
-      "name": "name of field (e.g. column name)",
-      "title": "A nicer human readable label or title for the field",
-      "type": "A string specifying the type",
-      "format": "A string specifying a format",
-      "description": "A description for the field"
+      "id": "The identifier of dataset 2",
+      "name": "The name of dataset 2",
+      "ObjectType": "The object type of dataset 2",
+      "description": "A description for the dataset 2",
+      "projectName": "A name of the project considered for the use of the dataset 2",
+      "tags": "A list of tags that can be used for searching the dataset 2",
     },
   ]
 
@@ -108,5 +107,109 @@ The following example presents the properties of the amenity datasets:
 ```
 
 ### fields
+
+#### properties
+
+| property name | property description | examples |
+| ------- | ------- | ------- |
+| name | The name of the field | `cityName`, `id`, `integrationDate`...  |
+| title| A human readable title of the field | `City name`, `Identifier`, `Inegration date`... |
+| type | A string specifying the format of the field| `string`, `date`, `integer`|
+| description | A complete description of the field | |
+| objectType | It refers to the referenced dataset type containing the field | `amenity`, `population` |
+
+These information are stored in a json file with an array listig the referenced fields:
+
+```json
+{
+
+  "fields": [
+    {
+      "name": "Name of the field 1",
+      "title": "Title of the field 1",
+      "type": "Type of the field 1",
+      "description": "Description of the field 1",
+      "objectType": "Object type of the field 1",
+    },
+    {
+      "name": "Name of the field 2",
+      "title": "Title of the field 2",
+      "type": "Type of the field 2",
+      "description": "Description of the field 2",
+      "objectType": "Object type of the field 2",
+    },
+
+}
+
+```
+
+#### example 
+
+The following example presents the properties of the amenity data fields:
+
+```json
+{
+
+  "fields": [
+    {
+      "name": "cityName",
+      "title": "City name",
+      "type": "string",
+      "description": "The name of the city where the amenities are extracted"
+      "objectType": "amenity",
+    },
+    {
+      "name": "featureCategory",
+      "title": "Amenity category",
+      "type": "string",
+      "description": "The category of the amenity feature as extracted from OSM database"
+      "objectType": "amenity",
+    },
+    {
+      "name": "featureType",
+      "title": "Amenity type",
+      "type": "string",
+      "description": "The type of the amenity feature as extracted from OSM database"
+      "objectType": "amenity",
+    },
+    {
+      "name": "id",
+      "title": "Amenity identifier",
+      "type": "string",
+      "description": "The OSM identifier of the amenity feature"
+      "objectType": "amenity",
+    },
+    {
+      "name": "integrationDate",
+      "title": "Amenity integration date",
+      "type": "date",
+      "description": "The date of the extraction of the amenity feature from OSM database"
+      "objectType": "amenity",
+    },
+    {
+      "name": "geometry",
+      "title": "Goegraphical coordinates of the amenity feature",
+      "type": "geometry",
+      "description": "The geographical coordinates of the amenity feature"
+      "objectType": "amenity",
+    },
+    {
+      "name": "objectType",
+      "title": "Dataset type",
+      "type": "string",
+      "description": "The object type to which the dataset is refering"
+      "objectType": "amenity",
+    },
+    {
+      "name": "projectName",
+      "title": "Project Name",
+      "type": "string",
+      "description": "The name of the project"
+      "objectType": "amenity",
+    },
+
+}
+
+```
 
 ## Metadata referencing process
