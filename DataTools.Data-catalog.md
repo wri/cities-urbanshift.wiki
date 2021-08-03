@@ -56,6 +56,7 @@ The Urbanshift data catalog data model can is composed of two files:
 | description | A description for the dataset | |
 | spatialAggregation| The spatial aggregation of the dataset|  `city`, `country`, `census region`...|
 | temporalAggregation| The temporal aggregation of the dataset|  `yearly`, `monthly`, `daily`...|
+| extent| TThe bounding rectangle of the item. [`xmin`, `ymin`, `xmax`, `ymax`]|  [-110.05, 44.13, -110, 44.98] |
 | projectName | A name of the project considered for the use of the dataset | `urbanshift`, `deepdive`, `data-portal`|
 | tags | A list of tags that can be used for searching the dataset | `administrative-boundaries`, `urbanshift`, `geojson`...|
 | storageArea | A name of the area where the dataset is stored  | `github`, `GEE assets`, `GCS`...|
