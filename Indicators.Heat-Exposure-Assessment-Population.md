@@ -6,7 +6,8 @@
 | ----- |----- |----- |----- | ----- |
 | AUE200cityStudyAreas | FeatureCollection | Administrative boundaries | _projects/wri-datalab/AUE/AUE200cityStudyAreas_| How this data has been generates? |
 | LandsatColl | ImageCollection |  | | Store this intermediate dataset in a specifi asset? |
-| WorldPop | ImageCollection | ImageCollection | _WorldPop/GP/100m/pop_age_sex_cons_unadj_|  |
+| WorldPop | ImageCollection | | _WorldPop/GP/100m/pop_age_sex_cons_unadj_|  |
+| Urban Land Use| ImageCollection | | _projects/wri-datalab/urban_land_use/v1_|  |
 
 # Data processing
 
@@ -125,5 +126,133 @@ var popFemale = popASun
     .reduce(ee.Reducer.sum())
     .rename('popFemale')
 ```
+
+- Compute total population original scale ?
+
+```java
+var TotalPopOrig = population.reduceRegions({collection:AOI,reducer:ee.Reducer.sum().setOutputs(['TotalPop']),scale:popScale})
+var totOrig = TotalPopOrig.first().get('TotalPop')
+```
+## Urban Land Use data
+
+- Collect Urban Land use data
+
+```java
+var TotalPopOrig = population.reduceRegions({collection:AOI,reducer:ee.Reducer.sum().setOutputs(['TotalPop']),scale:popScale})
+var totOrig = TotalPopOrig.first().get('TotalPop')
+```
+- Reproject population to match ULU projection ??
+
+```java
+var ULUfiltered = ulu6cat.filterBounds(AOI)
+var ULUprojection = ULUfiltered.first().projection(); 
+var ULUscale = ULUfiltered.first().projection().nominalScale()
+var ULUprojectionAt10m = ULUprojection.atScale(10)
+var ULU10mscale = ULUprojectionAt10m.nominalScale()
+```
+- Resample population raster (100m) to match ULU raster (5m)
+
+```java
+var PopImg5m = pop.first() 
+    // Force the next reprojection to aggregate instead of resampling.
+    .resample('bilinear')
+    // Request the data at the scale and projection of the ULU image.
+    .reproject({
+      crs: ULUprojectionAt10m //ULUprojection 
+    })
+```
+
+- Recalculate pixel values to new resolution [Float / (100/5)*(100/5)]
+
+```java
+var PopImgRecalc = PopImg5m
+    .expression('b(0) / ((oldRes/newRes)*(oldRes/newRes))', 
+    {oldRes: popScale, newRes: ULU10mscale}) //ULUscale}) 
+// Check population total
+var TotalPop5m = PopImgRecalc.reduceRegions({collection:AOI,reducer:ee.Reducer.sum().setOutputs(['TotalPop']),scale:ULU10mscale})//ULUscale})
+var tot5m = TotalPop5m.first().get('TotalPop')
+```
+
+- combine pop and ULU layers in one image.
+```java
+var bulu=ULUfiltered.select(uluband).mode()
+var bpop=PopImgRecalc
+var get_lulc_pop=function(lulc_value){
+  return ee.Image(bpop.updateMask(bulu.eq(lulc_value)).unmask(0))
+              .rename(ee.String('') //'pop_lulc-'
+              .cat(ee.Number(lulc_value).toInt().format()))
+}
+var lulc_pop=ee.Image(get_lulc_pop(0)).addBands([
+  get_lulc_pop(1),  
+  get_lulc_pop(2),  
+  get_lulc_pop(3),  
+  get_lulc_pop(4),  
+  get_lulc_pop(5),
+  get_lulc_pop(6),  
+])
+```
+
+- create image with population total for all residential, formal and non-formal residential classes
+
+```java
+var ResPop = lulc_pop.select(2).add(lulc_pop.select(3)).add(lulc_pop.select(4)).add(lulc_pop.select(5)).rename('population').selfMask()
+var nonFormPop = lulc_pop.select(2).add(lulc_pop.select(3)).rename('population').selfMask()
+var FormPop = lulc_pop.select(4).add(lulc_pop.select(5)).rename('population').selfMask()
+```
+
+- compute a list of metrics: 
+  - `nonFormVul`, `FormVul`, `TotResVul`, 
+  - `ResPopTot`, `ResVulTot`, `ResVulPct`, 
+  - `FormPopTot`, `FormVulTot`, `FormVulPct`
+  - `nonFormPopTot`, `nonFormVulTot`, `nonFormVulPct`
+  - `FormTotPct`, `nonFormTotPct`, `FormDisPopBurden`, `nonFormDisPopBurden`, `FormDisAvgBurden`, `nonFormDisAvgBurden`
+
+```java
+var nonFormVul = nonFormPop.updateMask(LSTmean.gte(LSTthres)).selfMask()
+var FormVul = FormPop.updateMask(LSTmean.gte(LSTthres)).selfMask()
+var TotResVul = ResPop.updateMask(LSTmean.gte(LSTthres)).selfMask()
+Map.addLayer(nonFormVul,popvizR,"Non-formal vulnerable population",true,0.5);
+Map.addLayer(FormVul,popvizR,"Formal vulnerable population",true,0.5);
+
+var ResPopTot = ResPop.reduceRegions({collection:AOI,reducer:ee.Reducer.sum(),tileScale:10})
+var ResVulTot = TotResVul.reduceRegions({collection:AOI,reducer:ee.Reducer.sum(),tileScale:10})
+var ResVulPct = ee.Number(ResVulTot.first().get('sum')).divide(ee.Number(ResPopTot.first().get('sum')))
+
+var FormPopTot = FormPop.reduceRegions({collection:AOI,reducer:ee.Reducer.sum(),tileScale:10})
+var FormVulTot = FormVul.reduceRegions({collection:AOI,reducer:ee.Reducer.sum(),tileScale:10})
+var FormVulPct = ee.Number(FormVulTot.first().get('sum')).divide(ee.Number(FormPopTot.first().get('sum')))
+
+var nonFormPopTot = nonFormPop.reduceRegions({collection:AOI,reducer:ee.Reducer.sum(),tileScale:10})
+var nonFormVulTot = nonFormVul.reduceRegions({collection:AOI,reducer:ee.Reducer.sum(),tileScale:10})
+var nonFormVulPct = ee.Number(nonFormVulTot.first().get('sum')).divide(ee.Number(nonFormPopTot.first().get('sum')))
+
+var FormTotPct = ee.Number(FormPopTot.first().get('sum')).divide(ee.Number(ResPopTot.first().get('sum')))
+var nonFormTotPct = ee.Number(nonFormPopTot.first().get('sum')).divide(ee.Number(ResPopTot.first().get('sum')))
+var FormDisPopBurden = FormVulPct.subtract(FormTotPct)
+var nonFormDisPopBurden = nonFormVulPct.subtract(nonFormTotPct)
+var FormDisAvgBurden = FormVulPct.subtract(ResVulPct)
+var nonFormDisAvgBurden = nonFormVulPct.subtract(ResVulPct)
+```
+
+- Compute exposure 
+
+```java
+var exposure = function(haz){
+  var nonFormVul = nonFormPop.updateMask(haz)
+  var FormVul = FormPop.updateMask(haz)
+  Map.addLayer(nonFormVul,popvizR,"Non-formal vulnerable population",true,0.5);
+  Map.addLayer(FormVul,popvizR,"Formal vulnerable population",true,0.5);
+  
+  var FormPct = ee.Number(FormVul.reduceRegions(AOI,ee.Reducer.sum()).first().get('sum'))
+    .divide(ee.Number(FormPop.reduceRegions(AOI,ee.Reducer.sum()).first().get('sum')))
+  var nonFormPct = ee.Number(nonFormVul.reduceRegions(AOI,ee.Reducer.sum()).first().get('sum'))
+    .divide(ee.Number(nonFormPop.reduceRegions(AOI,ee.Reducer.sum()).first().get('sum')))
+  //return haz.addBands(image.metadata('system:time_start'));
+  print('FormPct',FormPct)
+  print('nonFormPct',nonFormPct)
+}
+```
+
+
 
 # Output data
