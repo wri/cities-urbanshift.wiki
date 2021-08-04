@@ -130,17 +130,17 @@ var popFemale = popASun
 - Compute total population original scale ?
 
 ```java
-var ulu6cat = 
-  ee.ImageCollection('projects/wri-datalab/urban_land_use/v1')
-var uluband = 'lulc' //
+var TotalPopOrig = population.reduceRegions({collection:AOI,reducer:ee.Reducer.sum().setOutputs(['TotalPop']),scale:popScale})
+var totOrig = TotalPopOrig.first().get('TotalPop')
 ```
 ## Urban Land Use data
 
 - Collect Urban Land use data
 
 ```java
-var TotalPopOrig = population.reduceRegions({collection:AOI,reducer:ee.Reducer.sum().setOutputs(['TotalPop']),scale:popScale})
-var totOrig = TotalPopOrig.first().get('TotalPop')
+var ulu6cat = 
+  ee.ImageCollection('projects/wri-datalab/urban_land_use/v1')
+var uluband = 'lulc' //
 ```
 - Reproject population to match ULU projection ??
 
