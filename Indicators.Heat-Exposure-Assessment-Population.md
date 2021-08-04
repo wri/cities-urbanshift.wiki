@@ -11,7 +11,7 @@
 
 # Data processing
 
-## Land Surface Data
+## Land Surface Temperature Data
 
 - filter administrative boundaries of one city from `AUE200cityStudyAreas` dataset and select useful columns.
 ```java
