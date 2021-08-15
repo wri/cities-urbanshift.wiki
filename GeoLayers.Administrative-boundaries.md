@@ -1,4 +1,4 @@
-# Introduction
+# Definition
 
 The administrative boundaries are legally documented and attributed jurisdictional boundaries. They define the rights, responsibilities, and interests on the land. They provide a sub-division of the world into different entities at multiple levels: national and subnational. 
 
