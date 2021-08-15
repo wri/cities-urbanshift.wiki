@@ -8,9 +8,9 @@ available over 38 years, is among the most wide-spread used sensors for high res
 
 | Data source | Data provider | Description | Links |
 | ----- |----- |----- |----- |
-| Land Surface Temperature Estimation form the Landsat series | Sofia L. Ermida (Instituto Português do Mar e da Atmosfera) | Estimation of land surface temperature based on Landsat 4,5,7 and 8 computed within Google Earth Engine. | [Article](https://www.mdpi.com/2072-4292/12/9/1471); [GEE script](https://code.earthengine.google.com/?accept_repo=users/sofiaermida/landsat_smw_lst)
+| Land Surface Temperature Estimation form the Landsat series (Ermida et al., 2020) | Sofia L. Ermida (Instituto Português do Mar e da Atmosfera) | Estimation of land surface temperature based on Landsat 4,5,7 and 8 computed within Google Earth Engine. | [Article](https://www.mdpi.com/2072-4292/12/9/1471); [GEE script](https://code.earthengine.google.com/?accept_repo=users/sofiaermida/landsat_smw_lst)
 
-## Land Surface Temperature Estimation form the Landsat series
+## Land Surface Temperature Estimation form the Landsat series (Ermida et al., 2020)
 
 - A code repository with all the GEE scripts (in JavaScript) necessary to compute LSTs from Landsat data at 30m resolution
 - The repository allows users to perform any data analysis they require within GEE without the need to store data locally
