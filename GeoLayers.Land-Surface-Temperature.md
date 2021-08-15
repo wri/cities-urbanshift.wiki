@@ -13,7 +13,7 @@ available over 38 years, is among the most wide-spread used sensors for high res
 ## Land Surface Temperature Estimation form the Landsat series (Ermida et al., 2020)
 
 - A code repository with all the GEE scripts (in JavaScript) necessary to compute LSTs from Landsat data at 30m resolution
-- The repository allows users to perform any data analysis they require within GEE without the need to store data locally
+- The repository allows users to perform any data analysis they require within GEE without the need to store data locally: [link to the script in GEE](https://code.earthengine.google.com/?accept_repo=users/sofiaermida/landsat_smw_lst)
 - The LST is computed using the Statistical Mono-Window (SMW) algorithm developed by the Climate Monitoring Satellite Application Facility (CM-SAF) for deriving LST climate data records from Meteosat First and Second Generation (MFG and MSG)
 - Besides **Landsat data**, the LST production code makes use of two other datasets available within GEE, **atmospheric data** from the re-analyses of the National Center for Environmental Prediction (NCEP) and National Center for Atmospheric Research (NCAR) and **surface emissivity** from the Advanced Spaceborne Thermal Emission and Reflection Radiometer Global Emissivity Database (ASTER GED) developed by the National Aeronautics and Space Administration’s (NASA) Jet Propulsion Laboratory (JPL).
 - The quality of the LST data retrieved with the algorithm described above is evaluated by comparing the retrievals with in-situ LST from validation stations.
