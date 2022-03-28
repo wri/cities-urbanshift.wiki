@@ -5,14 +5,16 @@ We have identified the available datasets that can be used for addressing the pr
 - `collected`: The dataset is collected from the data source with respect to the city administrative boundaries and stored in AWS S3 bucket.
 - `explored`: Providing a raw data exploration notebook for collecting needed information about the metadata.
 - `documented`: Filling the necessary metadata that will be exposed through the data catalog.
-- `integrated`: Integrating the city scale data into the data hub with the needed information
-- `published`: The dataset is made publicly available in the data hub.
+- `integrated San-Jose`: Uploading the extracted dataset in the datahub and the corresponding metadata in the [data catalog json file](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/urbanshif_geolayers_metadata.json).
+- `published  San-Jose`: The dataset is made publicly available in the data hub.
+- `integrated All-cities`: Uploading the extracted dataset in the datahub and the corresponding metadata in the [data catalog json file](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/urbanshif_geolayers_metadata.json).
+- `published  All-cities`: The dataset is made publicly available in the data hub.
 
 The table below lists the different datasets we are considering to process for this project with their respective status.
 
 | Theme | Layer | Data source | Status |  Comments| 
 | ---- |---- |---- | ---- |---- |
-| Boundaries | Administrative boundaries | geoBoundaries | `collected` `explored` ||
+| Boundaries | Administrative boundaries | geoBoundaries | `collected` `explored` `documented` `integrated San-Jose` `published  San-Jose`| |
 | Land Use/Land cover | Dynamic World land use | Dynamic World | `collected` `explored` `integrated` | |
 | Land Use/Land cover | ESA World Cover | European SpatialAgenecy | `collected` `explored` | |
 | Land Use/Land cover | NDVI | | `collected` `explored` | |
