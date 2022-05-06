@@ -11,6 +11,8 @@ The baseline indicators consists of a list of metrics computed for all UrbanShif
 - For land cover/land use data, calculate intermediate tables regrouping the areas and percent of each land class compared to the whole city/region area and store them as csv files
 - For final indicators, calculating the values at different geographical levels and store them in the final aggregated table with respect to a common defined schemas.
 
+<img src="https://github.com/S-AI-F/wri-cities-urbanshift/blob/main/Data-Workflow.png" width="1000">
+
 # Intermediate outputs
 
 ## Aggregated tables
