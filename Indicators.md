@@ -7,9 +7,14 @@ The baseline indicators consists of a list of metrics computed for all UrbanShif
 
 # Data workflow
 
-# Intermediate tables
+- Extract city wide layers from global datasets and store them with respect to a defined schemas. Store the outputs as geotiff or geojson files depending on the data type
+- For land cover/land use data, calculate intermediate tables regrouping the areas and percent of each land class compared to the whole city/region area and store them as csv files
+- For final indicators, calculating the values at different geographical levels and store them in the final aggregated table with respect to a common defined schemas.
 
-## land-cover-esa
+# Intermediate outputs
+
+## Aggregated tables
+### cities-land-cover-esa
 
 | Field| Description| Type|
 | ----- |  ----- |-----   |
@@ -18,15 +23,64 @@ The baseline indicators consists of a list of metrics computed for all UrbanShif
 | geo_name |  The name of the area of analysis (`San_jose`...)   | string |
 | land_class|  The land class as extracted from ESA land cover  data (`Trees`,`Shrubland`, `Grassland`...)  | string |
 | area|  The area of land corresponding to the land class (unit: m²)  | float|
-| percent|  Percent of land class area coparing to the total area (unit: %)  | float|
-| year |  Percent of land class area coparing to the total area (unit: %)  | date |
+| percent|  Percent of land class area compared to the total area (unit: %)  | float|
+| year |  Percent of land class area compared to the total area (unit: %)  | date |
+| source |  Land cover data source (esa) | string |
 
+### cities-land-cover-glad
+
+| Field| Description| Type|
+| ----- |  ----- |-----   |
+| geo_level |  The aggregation level of the indicator (`municipality`,` metropolitan region`...)  | string |
+| geo_id |  The unique identifier of the area of analysis. This identifier is used for joining with the shapefiles (`CRI-San_jose`...)  | string |
+| geo_name |  The name of the area of analysis (`San_jose`...)   | string |
+| land_class|  The land class as extracted from GLAD land cover  data  | string |
+| area|  The area of land corresponding to the land class (unit: m²)  | float|
+| percent|  Percent of land class area compared to the total area (unit: %)  | float|
+| year |  Percent of land class area compared to the total area (unit: %)  | date |
+| source |  Land cover data source (glad) | string |
+
+### cities-ulu
+
+| Field| Description| Type|
+| ----- |  ----- |-----   |
+| geo_level |  The aggregation level of the indicator (`municipality`,` metropolitan region`...)  | string |
+| geo_id |  The unique identifier of the area of analysis. This identifier is used for joining with the shapefiles (`CRI-San_jose`...)  | string |
+| geo_name |  The name of the area of analysis (`San_jose`...)   | string |
+| land_class|  The land class as extracted from Intra-Urban land use data  | string |
+| area|  The area of land corresponding to the land class (unit: m²)  | float|
+| percent|  Percent of land class area compared to the total area (unit: %)  | float|
+| year |  Percent of land class area compared to the total area (unit: %)  | date |
+| source |  Urban Land Use | string |
+
+### City-wide layers
+
+| Theme | datasource | naming| example|
+| ----- |  ----- |-----   |-----   |
+| Boundaries |  geoBoundaries | boundary-city_id-year  | `boundary-CRI-San_jose-2017.geojson` |
+| Land cover |  ESA| landcover-esa-city_id-year  | `landcover-esa-CRI-San_jose-2020.geotiff` |
+| Land cover |  GLAD | landcover-glad-city_id-year  | `landcover-glad-CRI-San_jose-2020.geotiff` |
+| Land use|  ULU| landuse-ulu-city_id-year  | `landuse-ulu-CRI-San_jose-2020.geotiff` |
+| Native species|  GBIB | gbif-species_name-city_id-year  | `gbif-brids-CRI-San_jose-2020.geojson` |
+| Protected areas |  WDPA | wdpa-city_id-year  | `wdpa-CRI-San_jose-2020.geojson` |
+| Key Biodiversity areas |  KBA | kba-city_id-year  | `kba-CRI-San_jose-2020.geojson` |
 
 # Indicators table
 
-| Theme | Indicator name | Calculation metric | Datasets | Scripts |
-| ----- |  ----- | ----- | -----  | ----- |
-| Urban development | Urban Growth (SDG 11.3.1) |  Average rate of land development by admin district (km2/yr); Average rate of population growth by admin district (people/yr) | `Administrative boundaries` `Population` `Built-up Area` | |
-| Urban development | Urban Growth  |   |  | |
-| Urban development | Urban Growth and spatial risks |   |  | |
-| Urban development | Impervious area | Impervious area of all area within built-up area of admin boundary (km2)  | `GHSL % built-up or high-res land cover` `Administrative boundaries` `Buildup area (converted to vector)` | |
+The calculated indicators are stored in a dataframe with respect to the following schemas:
+
+| Field| Description| Type|
+| ----- |  ----- |-----   |
+| geo_level |  The aggregation level of the indicator (`municipality`,` metropolitan region`...)  | string |
+| geo_id |  The unique identifier of the area of analysis. This identifier is used for joining with the shapefiles (`CRI-San_jose`...)  | string |
+| geo_name |  The name of the area of analysis (`San_jose`...)   | string |
+| indicator_name|  The name of the calculated indicator (`proportion of natural area`, `Native Biodiversity in built up areas`...)  | string |
+| indicator_code |  The technical corresponding code of the indicator (`SICB-1`, `SICB-2`...)  | string |
+| value |  The value of the calculated indicator  | float|
+| year |  Percent of land class area compared to the total area (unit: %)  | date |
+| source |  The data sources names used for calculating the indicator (`[esa, gbif]`, `[glad]`...) | list |
+| unit | The corresponding unit  (`percent`, `m²`...)  | string |
+
+
+
+
