@@ -69,6 +69,8 @@ The baseline indicators consists of a list of metrics computed for all UrbanShif
 
 # Indicators table
 
+## Schema
+
 The calculated indicators are stored in a dataframe with respect to the following schemas:
 
 | Field| Description| Type|
@@ -84,5 +86,8 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | unit | The corresponding unit  (`percent`, `m²`...)  | string |
 
 
+## Indicators status and notebooks
 
-
+| Indicator name | Status | Notebook |
+| ----- |----- |----- |
+| proportion of natural areas | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
