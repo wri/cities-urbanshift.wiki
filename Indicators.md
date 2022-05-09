@@ -90,4 +90,4 @@ The calculated indicators are stored in a dataframe with respect to the followin
 
 | Indicator name | Status | Notebook |
 | ----- |----- |----- |
-| proportion of natural areas | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
+| percent of land with tree cover | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
