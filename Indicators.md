@@ -88,7 +88,7 @@ The calculated indicators are stored in a dataframe with respect to the followin
 
 ## Indicators status and notebooks
 
-| Indicator name | Status | Notebook |
-| ----- |----- |----- |
-| percent of land with tree cover | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
-| percent of open public space in built-up areas | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
+| Indicator code | Indicator name | Status | Notebook |
+| ----- | ----- |----- |----- |
+| ----- | percent of land with tree cover | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
+| ----- | percent of open public space in built-up areas | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
