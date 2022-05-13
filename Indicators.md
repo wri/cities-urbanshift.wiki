@@ -88,7 +88,8 @@ The calculated indicators are stored in a dataframe with respect to the followin
 
 ## Indicators status and notebooks
 
-| Indicator code | Indicator name | Status | Notebook |
-| ----- | ----- |----- |----- |
-| ----- | percent of land with tree cover | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
-| ----- | percent of open public space in built-up areas | ToDo | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
+| Indicator core code | Indicator name | Related indicators | Status | Notebook |
+| ----- | ----- |----- |----- | ----- |
+| BIO-7A, BIO-7B | habitat restoration | SICB-7 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/biodiversity/scripts/Biodiversity-GLADhabitat.ipynb)|
+| GRE-3 | percent of land with tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
+| GRE-9 | percent of open public space in built-up areas | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
