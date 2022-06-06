@@ -93,6 +93,7 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | BIO-2 | Habitat connectivity | SICB-2 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/habitat_connectivity.ipynb) |
 | BIO-4, BIO-5, BIO-6 | number of (bird or arthropod or plant) species, with IUCN Red List counts | SICB-4, SICB-5, SICB-6 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/species-count-estimates/get_GBIF_data_estimate_speciescounts.ipynb) |
 | BIO-7A, BIO-7B | habitat restoration | SICB-7 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/biodiversity/scripts/Biodiversity-GLADhabitat.ipynb)|
-| GRE-3 | percent of land with tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
+| BIO-11, GRE-3 | percent of land with tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
+| GRE-2 | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-NDVI-NDWI_trends.ipynb)|
 | GRE-9 | percent of open public space in built-up areas | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
 
