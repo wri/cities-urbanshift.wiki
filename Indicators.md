@@ -97,7 +97,7 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | GRE-3, BIO-11 | percent of land with tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
 | GRE-9 | percent of open public space in built-up areas | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
 
-# Scripts
+# Data pipeline
 
 
 | Goal | input | output | link | status |
