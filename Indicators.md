@@ -97,3 +97,11 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | GRE-3, BIO-11 | percent of land with tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
 | GRE-9 | percent of open public space in built-up areas | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
 
+# Scripts
+
+
+| Goal | input | output | link | status |
+| ----- | ----- |----- |----- | ----- |
+| Extract administrative boundaries | geoBoundaries database | `Boundaries (ADM-1)`, `Boundaries (ADM-2)` | | In progress|
+| Extract city-wide ESA land cover rasters and compute zonal statistics | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `ESA World cover`| ESA city-wide land cover rasters (_cities-urbanshift/data/land_use/esa_world_cover/world_cover_ARG-city_id.tif_)| | done |
+| Compute SICB-1: Percent of natural areas | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `ESA city-wide land cover rasters`| ESA land cover statistics ADM-1 (_cities-urbanshift/indicators/cities_lulc_stats_adm1.csv'_), Cities indicator table ADM-1 (_cities-urbanshift/indicators/cities_indicators_adm1.csv'_)| [link](https://colab.research.google.com/drive/17NpNA7Wurixdqrw0SLz4DEZdF1OEf7zp?usp=sharing)| In progress|
