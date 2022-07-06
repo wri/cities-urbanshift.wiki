@@ -121,7 +121,7 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | ARG-Buenos_Aires | [ARG-Buenos_Aires biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Buenos_Aires.html) |
 | ARG-Mendoza | [ARG-Mendoza biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Mendoza.html) |
 | ARG-Salta | [ARG-Salta biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Salta.html) |
-| ARG-Ushuai | [ARG-Ushuai biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Ushuai.html) |
+| ARG-Ushuaia | [ARG-Ushuaia biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Ushuaia.html) |
 | BRA-Belem | [BRA-Belem biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-BRA-Belem.html) |
 | BRA-Florianopolis| [BRA-Florianopolis biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-BRA-Florianopolis.html) |
 | BRA-Teresina| [BRA-Teresina biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-BRA-Teresina.html) |
