@@ -109,3 +109,34 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | Compute SICB-1: Percent of natural areas | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `ESA city-wide land cover rasters`| ESA land cover statistics ADM-1 (_cities-urbanshift/indicators/cities_lulc_stats_adm1.csv'_), Cities indicator table ADM-1 (_cities-urbanshift/indicators/cities_indicators_adm1.csv'_)| [link to script](https://colab.research.google.com/drive/17NpNA7Wurixdqrw0SLz4DEZdF1OEf7zp?usp=sharing)| `In progress`|
 | Extract city-wide GLAD land cover rasters | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `GLAD land cover`| GLAD city-wide land cover rasters (_cities-urbanshift/data/land_use/GLAD-ARD/city_id-GLAD-2020.tif_)| [link to script](https://colab.research.google.com/drive/1Gju38oPwfwokh6slLP7vGhp7uzirAo1Q?usp=sharing)| `Done` |
 | Compute SICB-7A & SICB-7B: Land restoration | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `GLAD city-wide land cover rasters`| Cities indicator table ADM-1 (_cities-urbanshift/indicators/cities_indicators_adm1.csv'_)| [link to script](https://colab.research.google.com/drive/1t5McvORPByBwxGO2HPcVNPzrWQdtxQeh?usp=sharing)| `Done` |
+
+# Outputs
+
+- Dashboard : https://wri-cities.shinyapps.io/UrbanShift-dashboard/
+
+- Reports
+
+| city | Biodiversity Report |
+| --- | ---- |
+| ARG-Buenos_Aires | [ARG-Buenos_Aires biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Buenos_Aires.html) |
+| ARG-Mendoza | [ARG-Mendoza biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Mendoza.html) |
+| ARG-Salta | [ARG-Salta biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Salta.html) |
+| ARG-Ushuai | [ARG-Ushuai biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Ushuai.html) |
+| BRA-Belem | [BRA-Belem biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-BRA-Belem.html) |
+| BRA-Florianopolis| [BRA-Florianopolis biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-BRA-Florianopolis.html) |
+| BRA-Teresina| [BRA-Teresina biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-BRA-Teresina.html) |
+| CHN-Ningbo| [CHN-Ningbo biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-CHN-Ningbo.html) |
+| CHN-Chongqing| |
+| CHN-Chengdu | |
+| CRI-San_Jose| [CRI-San_Jose biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-CRI-San_Jose.html) |
+| IDN-Balikpapan| [IDN-Balikpapan biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IDN-Balikpapan.html) |
+| IDN-Bitung| [IDN-Bitung biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IDN-Bitung.html) |
+| IDN-Jakarta| [IDN-Jakarta biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IDN-Jakarta.html) |
+| IDN-Palembang| [IDN-Palembang biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IDN-Palembang.html) |
+| IDN-Semarang| [IDN-Semarang biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IDN-Semarang.html) |
+| IND-Chennai| [IND-Chennai biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IND-Chennai.html) |
+| IND-Pune| [IND-Pune biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IND-Pune.html) |
+| IND-Surat| [IND-Surat biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-IND-Surat.html) |
+| MAR-Marrakech| [MAR-Marrakech biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-MAR-Marrakech.html) |
+| RWA-Kigali|  |
+| SLE-Freetown city| [SLE-Freetown biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-SLE-Freetown.html) |
