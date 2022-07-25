@@ -105,13 +105,15 @@ The calculated indicators are stored in a dataframe with respect to the followin
 # Data pipeline
 
 
-| Goal | input | output | link | status |
-| ----- | ----- |----- |----- | ----- |
-| Extract administrative boundaries | geoBoundaries database | `Boundaries (ADM-1)`, `Boundaries (ADM-2)` | | `In progress`|
-| Extract city-wide ESA land cover rasters | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `ESA World cover`| ESA city-wide land cover rasters (_cities-urbanshift/data/land_use/esa_world_cover/world_cover_ARG-city_id.tif_)| | `Done`|
-| Compute SICB-1: Percent of natural areas | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `ESA city-wide land cover rasters`| ESA land cover statistics ADM-1 (_cities-urbanshift/indicators/cities_lulc_stats_adm1.csv'_), Cities indicator table ADM-1 (_cities-urbanshift/indicators/cities_indicators_adm1.csv'_)| [link to script](https://colab.research.google.com/drive/17NpNA7Wurixdqrw0SLz4DEZdF1OEf7zp?usp=sharing)| `In progress`|
-| Extract city-wide GLAD land cover rasters | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `GLAD land cover`| GLAD city-wide land cover rasters (_cities-urbanshift/data/land_use/GLAD-ARD/city_id-GLAD-2020.tif_)| [link to script](https://colab.research.google.com/drive/1Gju38oPwfwokh6slLP7vGhp7uzirAo1Q?usp=sharing)| `Done` |
-| Compute SICB-7A & SICB-7B: Land restoration | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `GLAD city-wide land cover rasters`| Cities indicator table ADM-1 (_cities-urbanshift/indicators/cities_indicators_adm1.csv'_)| [link to script](https://colab.research.google.com/drive/1t5McvORPByBwxGO2HPcVNPzrWQdtxQeh?usp=sharing)| `Done` |
+| Goal | input | output | notebook |
+| ----- | ----- |----- |----- | 
+| Extract administrative boundaries | geoBoundaries database | `Cities boundaries` _(s3://cities-urbanshift/data/boundaries/v_0/)_, `Boundary georef` _(s3://cities-urbanshift/data/boundaries/v_0/boundary_georef.csv)_ | | 
+| Extract city-wide ESA land cover rasters | `Cities boundaries`, `ESA World cover` | `ESA World cover - city` _(s3://cities-urbanshift/data/land_use/esa_world_cover/v_0/)_| [notebook](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/extract-esa-worldcover.ipynb)| 
+| Catalog city-wide ESA land cover rasters | `Boundary georef`, `ESA World cover -  city` | `ESA World cover - city - metadata` _(s3://cities-urbanshift/data/land_use/esa_world_cover/v_0/metadata.json)_| [notebook](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/catalog-esa-worldcover.ipynb)| 
+| Compute land cover zonal stats - ESA World cover | `Cities boundaries`, `ESA World cover -  city` | `Land cover cities stats` _(s3://cities-urbanshift/indicators/cities_lulc_stats.csv)_ | [notebook](https://github.com/wri/cities-urbanshift/blob/main/baseline-indicators/biodiversity/notebooks/compute-land-cover-stats.ipynb)| 
+| Compute SICB-1: Percent of natural areas | `Boundary georef`, `Cities boundaries`, `ESA World cover -  city`| `cities indicators` _(s3://cities-urbanshift/indicators/cities_indicators.csv)_| [notebook](https://github.com/wri/cities-urbanshift/blob/main/baseline-indicators/biodiversity/notebooks/compute-indicator-SICB-1.ipynb)| 
+| Extract city-wide GLAD land cover rasters | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `GLAD land cover`| GLAD city-wide land cover rasters (_cities-urbanshift/data/land_use/GLAD-ARD/city_id-GLAD-2020.tif_)| [link to script](https://colab.research.google.com/drive/1Gju38oPwfwokh6slLP7vGhp7uzirAo1Q?usp=sharing)| 
+| Compute SICB-7A & SICB-7B: Land restoration | `Boundaries (ADM-1)`, `Boundaries (ADM-2)`, `GLAD city-wide land cover rasters`| Cities indicator table ADM-1 (_cities-urbanshift/indicators/cities_indicators_adm1.csv'_)| [link to script](https://colab.research.google.com/drive/1t5McvORPByBwxGO2HPcVNPzrWQdtxQeh?usp=sharing)| 
 
 # Outputs
 
