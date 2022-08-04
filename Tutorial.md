@@ -28,8 +28,24 @@ For example, the extracted layer from ESA World cover data for San Jose city is 
 # Referencing a new layer
 
 Once we extracted the layers for the different available cities, we need to reference the new extracted data by adding the metadata describing various properties: data source, spatial and temporal resolution and extent, format...
-For each layer, we generate a _json_ metadata file compiling the metadata for the list of cities. This metadata file is stored in the same folder as the corresponding extracted layers and is named _metadata.json_. You can find an example of a metadata file for ESA World Cover layers [in this link](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/land_use/esa_world_cover/v_0/metadata.json). An example of notebook used for generating the metadata file is available [in this link](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/catalog-esa-worldcover.ipynb).
 
+For each layer, we generate a _json_ metadata file compiling the metadata for the list of cities. This metadata file is stored in the same folder as the corresponding extracted layers and is named _metadata.json_. You can find an example of a metadata file for ESA World Cover layers [in this link](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/land_use/esa_world_cover/v_0/metadata.json). 
+
+An example of notebook used for generating the metadata file is available [in this link](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/catalog-esa-worldcover.ipynb).
+
+# Computing a new indicator
+
+If we are using an additional data source for computing a new indicator, we should start by extracting the city-wide layers and referencing as explained previously them before computing the indicator.
+
+The indicators should be calculated at the different levels: Areas of interest and the units of analysis.
+
+The computed indicators are stored in a csv file combining all the cities and sub-cities identifiers. Every new indicator should be added to this dataframe in a sperate column.
+
+| geo_id | geo_level | geo_name | indicator 1 | indicator 2 | ... | indicator n |
+| ----| ----| ---- | ---- | ---- | ---- | ---- |
+| CRI-San_jose_ADM-2_1 | ADM2 | CRI-San_jose | x1 | x2 | .... | xn |
+| CRI-San_jose_ADM-2_2 | ADM2 | CRI-San_jose | x1 | x2 | .... | xn |
+| ... | |  |  |  |  | |
 
 
 
