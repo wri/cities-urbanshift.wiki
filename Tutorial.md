@@ -28,7 +28,7 @@ Every city is defined by two geojson files:
   - one file corresponding to the list of geometries of the sub-city administrative areas (called units of analysis)
   - one file corresponding to the union of the units of analysis and referring to the city-wide geometry (called areas of interest)
 
-The geojson files names follow a specific format representing a concatenation of: the country isco code 3, the city name and administrative level. For example the boundary file of sub-city level 2 administrative areas of SanJose city-wide area is named as _boundary-CRI-San_Jose-ADM2.geojson_
+The geojson files names follow a specific format representing a concatenation of: the country isco code 3, the city name and administrative level. For example the boundary file of level 2 administrative areas in SanJose city is named as _boundary-CRI-San_Jose-ADM2.geojson_
 
 The geojson files must include 5 fields:
 
