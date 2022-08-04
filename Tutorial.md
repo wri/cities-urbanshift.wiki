@@ -3,8 +3,9 @@ Welcome dear contributor 🖐
 This page explains how you can contribute to this ambitious project 💪💪💪
 Two areas of contribution have been identified:
 - Extracting a new layer
-- Adding a new indicator
-- Adding new city
+- Referencing an extracted layer
+- Computing a new indicator
+- Integrating a new city
 
 # Extracting a new layer
 
@@ -19,7 +20,15 @@ Every city is characterized by two geojson files:
 The geojson files names respect a specific format representing a concatenation of: the country isco code 3, the city name and administrative level. For example the boundary file of sub-city level 2 administrative areas of SanJose city-wide area is named as _boundary-CRI-San_Jose-ADM2.geojson_
 - **The global data source** from which we want to extract subset of data. 
 
-The extraction of city-wide layers consists of generating a subset the global data source based on the city-wide geometry. The generated subset file need to be stored in a specific file in aws s3 and it will be reused by the apps and reports consuming the output data. Only geojson and Geotiff formtas are accepted for the extracted layers. The name of the extracted layers should contain the cities' identifiers (country code + city name) as defined in the administrative boundaries files. For example, the extratced layer from ESA World cover data for San Jose city is stored in this file: _https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/land_use/esa_world_cover/v_0/CHN-Ningbo-ADM3union-ESA-world_cover-2000.tif_.
+The extraction of city-wide layers consists of generating a subset the global data source based on the city-wide geometry. The generated subset file need to be stored in a specific file in aws s3 and it will be reused by the apps and reports consuming the output data. Only geojson and Geotiff formtas are accepted for the extracted layers. The name of the extracted layers should contain the cities' identifiers (country code + city name) as defined in the administrative boundaries files. 
+
+For example, the extracted layer from ESA World cover data for San Jose city is stored in this file: _https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/land_use/esa_world_cover/v_0/CHN-Ningbo-ADM3union-ESA-world_cover-2000.tif_. An example of notebook used for extracting this layer is available [in this link](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/extract-esa-worldcover.ipynb).
+
+
+# Referencing a new layer
+
+Once we extracted the layers for the different available cities, we need to reference the new extracted data by adding the metadata describing various properties: data source, spatial and temporal resolution and extent, format...
+For each layer, we generate a _json_ metadata file compiling the metadata for the list of cities. This metadata file is stored in the same folder as the corresponding extracted layers and is named _metadata.json_. You can find an example of a metadata file for ESA World Cover layers [in this link](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/land_use/esa_world_cover/v_0/metadata.json). An example of notebook used for generating the metadata file is available [in this link](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/catalog-esa-worldcover.ipynb).
 
 
 
