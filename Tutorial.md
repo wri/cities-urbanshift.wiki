@@ -30,7 +30,7 @@ Every city is defined by two geojson files:
 
 The geojson files names follow a specific format representing a concatenation of: the country isco code 3, the city name and administrative level. For example the boundary file of level 2 administrative areas in SanJose city is named as _boundary-CRI-San_Jose-ADM2.geojson_
 
-The geojson files must include 5 fields:
+The geojson files must include at least these 4 fields:
 
 | field | description |
 | --- | --- |
