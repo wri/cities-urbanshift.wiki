@@ -34,9 +34,9 @@ The geojson files must include at least these 4 fields:
 
 | field | description |
 | --- | --- |
-| geo_id | It is the unique identifier of every geometry within the whole list of geometries in all the cities. This field is very important since it is used for joining the inndicator table and geometries. It is generated as a concatenation of `geo_name`, `geo_level` and an iterator number. For example, if we have two geometries in the city `CRI-San_Jose` correspondinf to the admin level 2, they will have as identifiers: 'CRI-San_Jose_ADM2_1` and 'CRI-San_Jose_ADM2_1`. |
+| geo_id | It is the unique identifier of every geometry within the whole list of geometries in all the cities. This field is very important since it is used for joining the indicator table and geometries. It is generated as a concatenation of `geo_name`, `geo_level` and an iterator number. For example, if we have two geometries in the city `CRI-San_Jose` corresponding to the admin level 2, they will have as identifiers: 'CRI-San_Jose_ADM2_1` and 'CRI-San_Jose_ADM2_2`. |
 | geo_level| The administrative level (ADM1, ADN2, ADM3...). If the geometry is generated as the union of a list of sub-geometries in an admin level x, we should define it as `ADMx-union`|
-| geo_name| The name of the city as a concatenation of the country iso code 3 and the common name. For example, `CRI-San_jose` for `San Jose` in COsta Rica (CRI)|
+| geo_name| The name of the city as a concatenation of the country iso code 3 and the common name. For example, `CRI-San_jose` for `San Jose` in Costa Rica (CRI)|
 | geo_parent_name| Since we are considering two levels of analysis (the area of interest and the units of analysis) we track this parent/child relationship between the geometries using this field.|
 
 You can find [in this link](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/boundaries/v_0/boundary-CRI-San_Jose-ADM2union.geojson) an example of a geojson file corresponding to the area of interest for San Jose.
@@ -46,13 +46,13 @@ You can find [in this link](https://cities-urbanshift.s3.eu-west-3.amazonaws.com
 
 ## Parameter boundary table
 
-The parameter table is a key input in the whole process n=because it contains the list of cities we are processing and paths to the different boundaries by level. It is stored as a csv file in the aws s3 bucket [parameter file](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/boundaries/v_0/boundary_georef.csv). 
+The parameter table is a key input in the whole process because it contains the list of cities we are processing and paths to the different boundaries by level. It is stored as a csv file in the aws s3 bucket [parameter file](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/boundaries/v_0/boundary_georef.csv). 
 
 This should be updated every time we want to add a new city or change the area of interest or the units of analysis.
 
 | field | description |
 | ---- |---- |
-| geo_name | The technical name of the city as specified previsously: a concatenation of country code and city name |
+| geo_name | The technical name of the city as specified previously: a concatenation of country code and city name |
 | level | The administrative level label (region, city, metropolitan...).  |
 | aoi_boundary_name | The administrative level name corresponding to the defined area of interest (ADM1, ADM1union, ADM2, ADM2union,...)|
 | units_boundary_name | The administrative level name  corresponding to the defined units of analysis (ADM1, ADM2,...)|
@@ -63,13 +63,13 @@ This should be updated every time we want to add a new city or change the area o
 
 # Extracting a new layer
 
-One of the goal of Urbanshift project consists of extracting and documenting geospatial data for our partners cities. The extracted data and generated metadata describing it are shared within our [Data Hub](). These data can be then explored, visualized and downloaded by the cities.
+One of the goal of Urbanshift project consists of extracting and documenting geospatial data for our partners cities. The extracted data and generated metadata describing it are shared through a [Data Hub](). These data can be then explored, visualized and downloaded by the cities.
 
 In order to extract city-wide data we need: 
 - **The city-wide administrative boundaries** 
 - **The global data source** from which we want to extract subset of data. 
 
-The extraction of city-wide layers consists of generating a subset the global data source based on the city-wide geometry. The generated subset file need to be stored in a specific file in aws s3 and it will be reused by the apps and reports consuming the output data. Only geojson and Geotiff formtas are accepted for the extracted layers. The name of the extracted layers should contain the cities' identifiers (country code + city name) as defined in the administrative boundaries files. 
+The extraction of city-wide layers consists of generating a subset the global data source based on the city-wide geometry. The generated subset file need to be stored in a specific file in aws s3 and it will be reused by the apps and reports consuming the output data. Only geojson and Geotiff formats are accepted for the extracted layers. The name of the extracted layers should contain the cities' identifiers (country code + city name) as defined in the administrative boundaries files. 
 
 For example, the extracted layer from ESA World cover data for San Jose city is stored in this file: _https://cities-urbanshift.s3.eu-west-3.amazonaws.com/data/land_use/esa_world_cover/v_0/CHN-Ningbo-ADM3union-ESA-world_cover-2000.tif_. An example of notebook used for extracting this layer is available [in this link](https://github.com/wri/cities-urbanshift/blob/main/geospatial-layers/notebooks/extract-esa-worldcover.ipynb).
 
