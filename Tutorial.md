@@ -101,4 +101,5 @@ The indicator table compiling the list of computed indicators a specific csv fil
 
 The indicator table should be initialized in these cases: integration of a new city, deletion of an existing city, a change in the sub-city features. You can find the notebook to initialize the indicator table [in this link](https://github.com/wri/cities-urbanshift/blob/main/baseline-indicators/initiate-indicators.ipynb).
 
+# Indicator metadata file
 
