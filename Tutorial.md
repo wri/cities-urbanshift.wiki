@@ -5,7 +5,8 @@ Various areas of contribution have been identified:
 - Integrating a new city
 - Extracting a new layer
 - Referencing an extracted layer
-- Computing a new indicator
+- Computing a new final indicators
+
 
 # Integrating a new city
 
