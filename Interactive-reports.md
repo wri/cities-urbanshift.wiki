@@ -9,7 +9,7 @@ The table below provides links to the different interactive reports generated fo
 | ARG-Salta | [ARG-Salta biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-ARG-Salta.html) | |  `SICB-1`|
 | ARG-Ushuaia | [ARG-Ushuaia biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-ARG-Ushuaia.html) | |  `SICB-1`|
 | BRA-Belem | [BRA-Belem biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-BRA-Belem.html) | |  `SICB-1`|
-| BRA-Florianopolis| [BRA-Florianopolis biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-BRA-Florianopolis.html) | |  `SICB-1`|
+| BRA-Florianopolis| [BRA-Florianopolis biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-BRA-Florianopolois.html) | |  `SICB-1`|
 | BRA-Teresina| [BRA-Teresina biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-BRA-Teresina.html) | |  `SICB-1`|
 | CHN-Ningbo| [CHN-Ningbo biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-CHN-Ningbo.html) | |  `SICB-1`|
 | CHN-Chongqing| [CHN-Chongqing biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-CHN-Chongqing.html) | |  `SICB-1`|
