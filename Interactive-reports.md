@@ -4,7 +4,7 @@ The table below provides links to the different interactive reports generated fo
 
 | city | Reports without raw data layers (light version) | Reports with raw data layers (complete version) |
 | --- | ---- | ---- |
-| ARG-Buenos_Aires | [ARG-Buenos_Aires biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Buenos_Aires.html) | |
+| ARG-Buenos_Aires | [ARG-Buenos_Aires biodiversity report - Light](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/reports/UrbanShift-Biodiversity-ARG-Buenos_Aires.html) | |
 | ARG-Mendoza | [ARG-Mendoza biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Mendoza.html) | |
 | ARG-Salta | [ARG-Salta biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Salta.html) | |
 | ARG-Ushuaia | [ARG-Ushuaia biodiversity report](https://cities-urbanshift.s3.eu-west-3.amazonaws.com/baseline-indicators/biodiversity/reports/UrbanShift-Biodiversity-ARG-Ushuaia.html) | |
