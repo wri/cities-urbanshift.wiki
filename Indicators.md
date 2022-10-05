@@ -104,7 +104,7 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | GRE-3.2 | % population with access to public open space within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
 | GRE-3.3 | % population with threshold level (10%+) of tree cover within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
 | LND-7 | % of Key Biodiversity Areas under formal protection | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-7.ipynb) |
-| LND-7 | % of Key Biodiversity Area that is built up | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-8.ipynb) |
+| LND-8 | % of Key Biodiversity Area that is built up | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-8.ipynb) |
 
 # Data pipeline
 
