@@ -90,6 +90,7 @@ The calculated indicators are stored in a dataframe with respect to the followin
 
 | Indicator core code | Indicator name | Related indicators | Status | Notebook |
 | ----- | ----- |----- |----- | ----- |
+| BIO-1 | percent of land classified as natural area | SICB-1 | Draft | [link to notebook\(https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-BIO-1.ipynb) |
 | BIO-2 | Habitat connectivity | SICB-2 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/compute-indicator-SICB-2.ipynb) |
 | BIO-3 | Diversity within built-up areas | SICB-3 | draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-SICB-3.ipynb) |
 | BIO-4, BIO-5, BIO-6 | number of (bird or arthropod or plant) species, with IUCN Red List counts | SICB-4, SICB-5, SICB-6 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/species-count-estimates/get_GBIF_data_estimate_speciescounts.ipynb) |
