@@ -3,8 +3,8 @@
 This project is focused on developing baseline indicators and related maps for several UrbanShift cities. Selected indicators are in four themes: 
 1. [Biodiversity (BIO)](#BIO-Biodiversity)
 2. [Land protection and restoration (LND)](#LND-Land-protection-and-restoration)
-3. [Greenspace access (GRE)](GRE-Greenspace-access)
-4. [Climate mitigation(GHG)](GHG-Climate-mitigation)
+3. [Greenspace access (GRE)](#GRE-Greenspace-access)
+4. [Climate mitigation (GHG)](#GHG-Climate-mitigation)
 
 ## Indicators status and notebooks
 
@@ -51,8 +51,30 @@ Natural areas support biodiversity by providing habitat. They also provide human
 #### Methods
 Natural ecosystems are defined as all areas that are natural and not highly disturbed or completely human-altered landscapes. Examples of natural ecosystems include forests, mangroves, freshwater swamps, natural grasslands, streams, lakes, etc. Parks, golf courses, cropland, and roadside plantings are not considered natural. This indicator is calculated as the percent of natural area within the city boundary: (Total area of natural, restored and naturalized areas) ÷ (Area of city) × 100%. We calculated this indicator using the ESA WorldCover 10 m 2020 V100 land-classification map. We included as natural area all land classified as trees, shrubland, grassland, herbaceous wetland, mangrove, or moss and lichen.
 
+### BIO-2: Connectivity of ecological networks
+### BIO-3: Biodiversity in built-up areas (birds)
+### BIO-4: Change in number of vascular plants
+### BIO-5: Change in number of birds
+### BIO-6: Change in number of arthropods
 
 ## LND: Land protection and restoration
+### LND-1: Permeable areas
+### LND-2: Tree cover
+### LND-3: Trends of vegetation and water cover
+### LND-4: Proportion of natural areas restored
+### LND-5: Number of habitat types restored
+### LND-6: Protected areas
+### LND-7: Protection of Key Biodiversity Areas
+### LND-8: Built-up Key Biodiversity Areas
+
 ## GRE: Greenspace access
+### GRE-1: Area of recreational space per capita
+### GRE-2: Built-up area that is open space for public use
+### GRE-3: Population with access to public open space within walking distance
+### GRE-4: Population with tree cover within walking distance
 
 ## GHG: Climate mitigation
+### GHG-1: GHG emissions by pollutant and sector
+### GHG-2: Carbon flux from trees
+
+
