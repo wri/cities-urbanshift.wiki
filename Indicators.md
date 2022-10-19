@@ -11,7 +11,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Theme | Indicator core code | Indicator name | Related indicators | Status | Notebook |
 | ----- | ----- | ----- |----- |----- | ----- |
 | Biodiversity | BIO-1 | Natural Areas | SICB-1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/main/baseline-indicators/biodiversity/notebooks/compute-indicator-SICB-1.ipynb)|
-| Biodiversity | BIO-2 | Connectivity of ecological networks | SICB-2 | | [link to notebook]|
+| Biodiversity | BIO-2 | Connectivity of ecological networks | SICB-2 | | [link to notebook]()|
 | Biodiversity | BIO-3 | Biodiversity in built-up areas (birds) | SICB-3 | | [link to notebook]|
 | Biodiversity | BIO-4 | Change in number of vascular plants | SICB-4 | | [link to notebook]|
 | Biodiversity | BIO-5 | Change in number of birds | SICB-5 | | [link to notebook]|
