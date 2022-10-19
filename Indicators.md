@@ -24,10 +24,10 @@ This project is focused on developing baseline indicators and related maps for s
 | Land protection and restoration | LND-6 | Protected areas | SICB-8 | | [link to notebook]|
 | Land protection and restoration | LND-7 | Protection of Key Biodiversity Areas |  | | [link to notebook]|
 | Land protection and restoration | LND-8 | Built-up Key Biodiversity Areas |  | | [link to notebook]|
-| Greenspace access | GRE-1 | Recreational Services: Area of recreational space per capita | SICB-12 | | [link to notebook]|
-| Greenspace access | GRE-2 | Built-up area that is open space for public use | SDG 11.7.1; C4F-3.1 | | [link to notebook]|
-| Greenspace access | GRE-3 | Proximity to Parks: population with access to public open space within walking distance (400m) | SICB-13; C4F-3.2 | | [link to notebook]|
-| Greenspace access | GRE-4 | Population with threshold level (10%+) of tree cover within walking distance (400m) | C4F-3.3 | | [link to notebook]|
+| Greenspace access | GRE-1 | Recreational Services: Area of recreational space per capita | SICB-12 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-1-openspace-per-capita.ipynb)|
+| Greenspace access | GRE-2 | Built-up area that is open space for public use | SDG 11.7.1; C4F-3.1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-2-builtup-openspace.ipynb)|
+| Greenspace access | GRE-3 | Proximity to Parks: population with access to public open space within walking distance (400m) | SICB-13; C4F-3.2 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-3-GRE-4-population-openspace-tree.ipynb)|
+| Greenspace access | GRE-4 | Population with threshold level (10%+) of tree cover within walking distance (400m) | C4F-3.3 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-3-GRE-4-population-openspace-tree.ipynb)|
 | Climate mitigation | GHG-1 | Level and share of GHG emissions by pollutant and sector | SDG 13.2.2; C4F-5.1 | | [link to notebook]|
 | Climate mitigation | GHG-2 | Average annual carbon flux from trees per hectare of city area | C4F-5.2 | | [link to notebook]|
 
