@@ -103,7 +103,11 @@ Note also that the Singapore Index Indicators 4-6 require calculation of changes
 
 ## LND: Land protection and restoration
 ### LND-1: Permeable areas
-This indicator is the inverted value (1-n) of the the value calculated for Cities4Forests indicator [GRE-4.4](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-44-impervious-surfaces)
+#### Definition 
+#### Importance
+Impervious areas are areas in which pavement or other barriers to water movement prevent water from percolating into the soil. As climate change in many places will change precipitation regimes, many cities with large areas of impervious surface will experience high peaks in water flow and flooding damage to infrastructure and natural areas. This type of flooding also lowers the quality of receiving waters, impacting the biodiversity of aquatic and marine systems.
+#### Methods
+This indicator is calculated by measuring the proportion of all permeable areas to total terrestrial area of city: (Total permeable area) ÷ (Total terrestrial area of the city) × 100%
 
 
 ### LND-2: Tree cover
