@@ -10,20 +10,20 @@ This project is focused on developing baseline indicators and related maps for s
 
 | Theme | Indicator core code | Indicator name | Related indicators | Status | Notebook |
 | ----- | ----- | ----- |----- |----- | ----- |
-| Biodiversity | BIO-1 | Natural Areas | SICB-1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/main/baseline-indicators/biodiversity/notebooks/compute-indicator-SICB-1.ipynb)|
+| Biodiversity | BIO-1 | Natural Areas | SICB-1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-BIO-1.ipynb)|
 | Biodiversity | BIO-2 | Connectivity of ecological networks | SICB-2 | | [link to notebook]()|
-| Biodiversity | BIO-3 | Biodiversity in built-up areas (birds) | SICB-3 | | [link to notebook]|
+| Biodiversity | BIO-3 | Biodiversity in built-up areas (birds) | SICB-3 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-SICB-3.ipynb)|
 | Biodiversity | BIO-4 | Change in number of vascular plants | SICB-4 | | [link to notebook]|
 | Biodiversity | BIO-5 | Change in number of birds | SICB-5 | | [link to notebook]|
 | Biodiversity | BIO-6 | Change in number of arthropods | SICB-6 | | [link to notebook]|
-| Land protection and restoration | LND-1 | Permeable areas | SICB-10 | | [link to notebook]|
+| Land protection and restoration | LND-1 | Permeable areas | SICB-10 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-1.ipynb)|
 | Land protection and restoration | LND-2 | Tree cover | SICB-11; SDG 15.1.1 | | [link to notebook]|
 | Land protection and restoration | LND-3 | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | | [link to notebook]|
 | Land protection and restoration | LND-4 | Proportion of natural areas restored | SICB-7A | | [link to notebook]|
 | Land protection and restoration | LND-5 | Number of habitat types restored | SICB-7B | | [link to notebook]|
-| Land protection and restoration | LND-6 | Protected areas | SICB-8 | | [link to notebook]|
-| Land protection and restoration | LND-7 | Protection of Key Biodiversity Areas |  | | [link to notebook]|
-| Land protection and restoration | LND-8 | Built-up Key Biodiversity Areas |  | | [link to notebook]|
+| Land protection and restoration | LND-6 | Protected areas | SICB-8 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-6.ipynb)|
+| Land protection and restoration | LND-7 | Protection of Key Biodiversity Areas |  | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-7.ipynb)|
+| Land protection and restoration | LND-8 | Built-up Key Biodiversity Areas |  | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-8.ipynb)|
 | Greenspace access | GRE-1 | Recreational Services: Area of recreational space per capita | SICB-12 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-1-openspace-per-capita.ipynb)|
 | Greenspace access | GRE-2 | Built-up area that is open space for public use | SDG 11.7.1; C4F-3.1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-2-builtup-openspace.ipynb)|
 | Greenspace access | GRE-3 | Proximity to Parks: population with access to public open space within walking distance (400m) | SICB-13; C4F-3.2 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-GRE-3-GRE-4-population-openspace-tree.ipynb)|
