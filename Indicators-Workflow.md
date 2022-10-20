@@ -90,9 +90,9 @@ The calculated indicators are stored in a dataframe with respect to the followin
 
 | Indicator core code | Indicator name | Related indicators | Status | Notebook |
 | ----- | ----- |----- |----- | ----- |
-| BIO-1 | percent of land classified as natural area | SICB-1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-BIO-1.ipynb) |
-| BIO-2 | Habitat connectivity | SICB-2 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/compute-indicator-SICB-2.ipynb) |
-| BIO-3 | Diversity within built-up areas | SICB-3 | draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-SICB-3.ipynb) |
+| BIO-1 | percent of land classified as natural area | SICB-1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-BIO-1.ipynb) |
+| BIO-2 | Habitat connectivity | SICB-2 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/compute-indicator-SICB-2.ipynb) |
+| BIO-3 | Diversity within built-up areas | SICB-3 | draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-SICB-3.ipynb) |
 | BIO-4, BIO-5, BIO-6 | number of (bird or arthropod or plant) species, with IUCN Red List counts | SICB-4, SICB-5, SICB-6 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/species-count-estimates/get_GBIF_data_estimate_speciescounts.ipynb) |
 | BIO-7A, BIO-7B | habitat restoration | SICB-7 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/biodiversity/scripts/Biodiversity-GLADhabitat.ipynb)|
 | GRE-4.5 | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-NDVI-NDWI_trends.ipynb)|
@@ -103,10 +103,10 @@ The calculated indicators are stored in a dataframe with respect to the followin
 | GRE-3.1 | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
 | GRE-3.2 | % population with access to public open space within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
 | GRE-3.3 | % population with threshold level (10%+) of tree cover within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
-| LND-1 | % impervious area | SICB-10 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-1.ipynb) |
-| LND-6 | % percent protected | SICB-8 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-6.ipynb) |
-| LND-7 | % of Key Biodiversity Areas under formal protection |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-7.ipynb) |
-| LND-8 | % of Key Biodiversity Area that is built up |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/connectivity-indicator/baseline-indicators/biodiversity/scripts/compute-LND-8.ipynb) |
+| LND-1 | % impervious area | SICB-10 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-1.ipynb) |
+| LND-6 | % percent protected | SICB-8 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-6.ipynb) |
+| LND-7 | % of Key Biodiversity Areas under formal protection |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-7.ipynb) |
+| LND-8 | % of Key Biodiversity Area that is built up |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-8.ipynb) |
 
 # Data pipeline
 
