@@ -185,12 +185,12 @@ Parks, natural areas and other green spaces provide city residents with invaluab
 #### Methods
 The recreational services indicator is calculated as (Total area of recreational space) ÷ (1000 population ÷ 1000). Data on recreational areas were taken from the crowdsourced data initiative OpenStreetMap.
 
-### GRE-2: Urban open space
+### GRE-2: Urban open space for public use
 #### Definition 
 Percent of built-up area that is open space for public use
 Same as Cities4Forests indicator [GRE-3.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-31-open-space-for-public-use)
 
-### GRE-3: Proximity to parks
+### GRE-3: Proximity to public open space
 #### Definition 
 Percent of population with access to public open space within walking distance (400m)
 Same as Cities4Forests indicator [GRE-3.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-32-access-to-public-open-space)
