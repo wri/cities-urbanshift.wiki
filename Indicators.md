@@ -41,7 +41,7 @@ Most of the indicators in this category are described in the [Singapore Index on
 ### BIO-1: Natural Areas
 
 #### Definition 
-This indicator is computed as the average percent of natural areas within the administrative boundaries of the city.
+Percent of land that is within natural area land classes
 
 #### Data sources
 
@@ -74,6 +74,8 @@ We calculated this indicator using the [UMD GLAD Landsat Analysis Ready](https:/
 
 ### BIO-3: Biodiversity in built-up areas (birds)
 #### Definition 
+Percent of birds observed in all areas of the city that were observed in built-up areas
+
 #### Importance
 Cities often include large amounts of built-up land and brownfield sites. These areas are not typically thought of as high-quality habitat, but they can support some species. This indicator reflects the ability of built-up areas to support biodiversity, using birds as an indicator group. Built-up areas include impermeable surfaces like buildings, roads, drainage channels, etc., and anthropogenic green spaces like roof gardens, roadside planting, golf courses, private gardens, cemeteries, lawns, urban parks, etc.
 
@@ -82,6 +84,7 @@ The indicator is calculated as: (Number of bird species observed in built-up are
 
 ### BIO-4, BIO-5, BIO-6: Change in number of species (vascular plants, birds, arthropods)
 #### Definition 
+Number of observations of vascular plants, birds and arthropods (2016-2021)
 #### Importance
 Direct measurement of biodiversity is important, but it would be impossible to assess directly the diversity and health of all wild populations in a city. We therefore provide diversity data on the three indicator taxa chosen by the Singapore Index as proxies for overall biodiversity: birds, arthropods, and vascular plants. 
 * Birds (the Aves) are one of the most visible species groups in urban areas, and they are often considered as a key indicator of environmental quality. They are well studied by academics and amateur naturalists worldwide, they are sensitive to environmental and habitat changes, and they are comparatively easy to observe and count. The Singapore Index includes the change in the number of bird species over time.
@@ -104,6 +107,7 @@ Note also that the Singapore Index Indicators 4-6 require calculation of changes
 ## LND: Land protection and restoration
 ### LND-1: Permeable areas
 #### Definition 
+Percent of land area that has permeable surface
 #### Importance
 Impervious areas are areas in which pavement or other barriers to water movement prevent water from percolating into the soil. As climate change in many places will change precipitation regimes, many cities with large areas of impervious surface will experience high peaks in water flow and flooding damage to infrastructure and natural areas. This type of flooding also lowers the quality of receiving waters, impacting the biodiversity of aquatic and marine systems.
 #### Methods
@@ -112,6 +116,7 @@ This indicator is calculated by measuring the proportion of all permeable areas 
 
 ### LND-2: Tree cover
 #### Definition 
+Percent of land area that has tree cover
 #### Importance
 Trees provide numerous services to cities: they provide cooling, improve air quality, store carbon, reduce noise pollution, and regulate the water cycle. Trees also provide habitat for birds, insects and mammals, and generally improve local ecosystem health.
 #### Methods
@@ -124,6 +129,7 @@ This indicator calculated is based on tree canopy cover data from [Trees in Mosa
 
 ### LND-4: Proportion of natural areas restored
 #### Definition 
+Area of habitat land restored between 2000 and 2020 as % of 2000 habitat land
 #### Importance
 A direct way for a city to improve biodiversity is to convert poor habitat or non-habitat land to good habitat. Good habitat generally includes multispecies vegetation and enough structural complexity to provide shade and cover. The Singapore Index’s Indicator 7 calls on cities either to estimate the area of land restored to “good ecological functioning” or to enumerate the types of habitat restored. We provide indicators to support the habitat-type enumeration method.
 #### Methods
@@ -134,6 +140,7 @@ Note that this method differs somewhat from what is described in the Singapore I
 
 ### LND-5: Types of natural areas restored
 #### Definition 
+Number of habitat types restored between 2000 and 2020 as % of all habitat types in the city
 #### Importance
 #### Methods
 This indicators calculated by the formula (Number of habitat types restored) ÷ (number of habitat types in the city).
@@ -144,6 +151,7 @@ Note that our method differs from that in the Singapore Index: we use new habita
 
 ### LND-6: Protected areas
 #### Definition 
+Percent of land area that is designated as protected area
 #### Importance
 Protected or secured natural areas indicate local and other governments’ legally formalized commitment to biodiversity conservation. Protected areas are lands (or waters) with legal restrictions on development or use, and sometimes physical barriers to entry. 
 #### Methods
@@ -151,6 +159,7 @@ This indicator uses the following formula: Area of protected or secured natural 
 
 ### LND-7: Protection of Key Biodiversity Areas
 #### Definition 
+Percent of Key Biodiversity Area land area that is designated as protected area
 #### Importance
 Key Biodiversity Areas (KBAs) are areas that have been identified by the KBA Partnership as being important to global biodiversity, generally because they include either a globally important type of habitat or because they include habitat for a globally important species. Cities can contribute to the global persistence of biodiversity by limiting development within KBAs, or possibly formally protecting land within KBAs.
 
@@ -161,32 +170,44 @@ KBAs can often benefit from formal protection (but see [this guidance](https://w
 
 ### LND-8: Built-up Key Biodiversity Areas
 #### Definition 
+Percent of Key Biodiversity Areas that are within built-up areas
 #### Importance
 Habitat quality in built-up areas tends to be lower than in natural areas. Habitat quality in KBAs might therefore be improved by habitat-restoration efforts that convert built-up areas to natural ecosystem types. 
 #### Methods
 We provide an indicator that describes how much of the KBA area within the city is built-up. The formula is: (Area of built-up KBA within city) ÷ (Total area of KBA within city). The data on built-up areas are from the [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). Note that while we are not allowed to provide spatial data on KBAs for download, all KBA data can be requested from BirdLife International at http://keybiodiversityareas.org/kba-data/request.
 
 ## GRE: Greenspace access
-### GRE-1: Area of recreational space per capita
+### GRE-1: Recreational space per capita
 #### Definition 
+Hectares of recreational space (open space for public use) per 1000 people
 #### Importance
 Parks, natural areas and other green spaces provide city residents with invaluable recreational, spiritual, cultural, and educational services. They are essential for human physical and psychological health.
 #### Methods
 The recreational services indicator is calculated as (Total area of recreational space) ÷ (1000 population ÷ 1000). Data on recreational areas were taken from the crowdsourced data initiative OpenStreetMap.
 
-### GRE-2: Built-up area that is open space for public use
+### GRE-2: Urban open space
+#### Definition 
+Percent of built-up area that is open space for public use
 Same as Cities4Forests indicator [GRE-3.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-31-open-space-for-public-use)
 
-### GRE-3: Population with access to public open space within walking distance
+### GRE-3: Proximity to parks
+#### Definition 
+Percent of population with access to public open space within walking distance (400m)
 Same as Cities4Forests indicator [GRE-3.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-32-access-to-public-open-space)
 
-### GRE-4: Population with tree cover within walking distance
+### GRE-4: Proximity to tree cover
+#### Definition 
+Percent of population with 10% or greater tree cover within walking distance (400m)
 Same as Cities4Forests indicator [GRE-3.3](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-33-access-to-tree-cover)
 
 
 ## GHG: Climate mitigation
-### GHG-1: GHG emissions by pollutant and sector
+### GHG-1: Greenhouse gas emissions
+#### Definition 
+GHG emissions (CO2e) from city disaggregated by pollutant and sector
 Same as Cities4Forests indicator [GRE-5.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-51-greenhouse-gas-emissions)
 
-### GHG-2: Carbon flux from trees
+### GHG-2: Climate change impact of trees
+#### Definition 
+Average annual carbon flux from trees (2001-2021) per hectare of city area (Mg CO2e/ha)
 Same as Cities4Forests indicator [GRE-5.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-52-climate-change-impact-of-trees)
