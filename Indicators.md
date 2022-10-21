@@ -17,7 +17,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Biodiversity | BIO-5 | Change in number of birds | SICB-5 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/species-count-estimates/get_GBIF_data_estimate_speciescounts.ipynb)|
 | Biodiversity | BIO-6 | Change in number of arthropods | SICB-6 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/species-count-estimates/get_GBIF_data_estimate_speciescounts.ipynb)|
 | Land protection and restoration | LND-1 | Permeable areas | SICB-10 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-1.ipynb)|
-| Land protection and restoration | LND-2 | Tree cover | SICB-11; SDG 15.1.1 | | [link to notebook]|
+| Land protection and restoration | LND-2 | Tree cover | SICB-11; SDG 15.1.1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-LND-2-percent-tree-cover.ipynb)|
 | Land protection and restoration | LND-3 | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | | [link to notebook]|
 | Land protection and restoration | LND-4 | Proportion of natural areas restored | SICB-7A | | [link to notebook]|
 | Land protection and restoration | LND-5 | Number of habitat types restored | SICB-7B | | [link to notebook]|
