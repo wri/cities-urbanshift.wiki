@@ -115,7 +115,7 @@ This indicator is calculated by measuring the proportion of all permeable areas 
 #### Importance
 Trees provide numerous services to cities: they provide cooling, improve air quality, store carbon, reduce noise pollution, and regulate the water cycle. Trees also provide habitat for birds, insects and mammals, and generally improve local ecosystem health.
 #### Methods
-This indicator calculated is based on tree canopy cover data from [Trees in Mosaic Landscapes](https://doi.org/10.1080/01431161.2020.1841324). The trees included may be planted or naturally occurring. The formula is: (Land area under tree canopy) ÷ (Total terrestrial area of the city). 
+This indicator calculated is based on tree canopy cover data from [Trees in Mosaic Landscapes](https://doi.org/10.1080/01431161.2020.1841324). The trees included may be planted or naturally occurring. The formula is: (Land area under tree canopy) ÷ (Total terrestrial area of the city). This indicator differs from Cities4Forests indicator [GRE 1.4](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-14-tree-cover) in three ways: it is calculating the mean tree cover (rather than the percent of pixels with any tree cover), it is calculated over the entire area of interest (not just builtup areas within it), and it counts the areas with tree cover (rather than those without). 
 
 ### LND-3: Trends of vegetation and water cover
 #### Definition 
