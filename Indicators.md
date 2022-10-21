@@ -187,27 +187,32 @@ The recreational services indicator is calculated as (Total area of recreational
 
 ### GRE-2: Urban open space for public use
 #### Definition 
-Percent of built-up area that is open space for public use
-Same as Cities4Forests indicator [GRE-3.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-31-open-space-for-public-use)
+Percent of built-up area that is open space for public use.
+
+Same as Cities4Forests indicator [GRE-3.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-31-open-space-for-public-use).
 
 ### GRE-3: Proximity to public open space
 #### Definition 
-Percent of population with access to public open space within walking distance (400m)
-Same as Cities4Forests indicator [GRE-3.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-32-access-to-public-open-space)
+Percent of population with access to public open space within walking distance (400m).
+
+Same as Cities4Forests indicator [GRE-3.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-32-access-to-public-open-space).
 
 ### GRE-4: Proximity to tree cover
 #### Definition 
-Percent of population with 10% or greater tree cover within walking distance (400m)
-Same as Cities4Forests indicator [GRE-3.3](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-33-access-to-tree-cover)
+Percent of population with 10% or greater tree cover within walking distance (400m).
+
+Same as Cities4Forests indicator [GRE-3.3](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-33-access-to-tree-cover).
 
 
 ## GHG: Climate mitigation
 ### GHG-1: Greenhouse gas emissions
 #### Definition 
-GHG emissions (CO2e) from city disaggregated by pollutant and sector
-Same as Cities4Forests indicator [GRE-5.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-51-greenhouse-gas-emissions)
+GHG emissions (CO2e) from city disaggregated by pollutant and sector. 
+
+Same as Cities4Forests indicator [GRE-5.1](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-51-greenhouse-gas-emissions).
 
 ### GHG-2: Climate change impact of trees
 #### Definition 
-Average annual carbon flux from trees (2001-2021) per hectare of city area (Mg CO2e/ha)
-Same as Cities4Forests indicator [GRE-5.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-52-climate-change-impact-of-trees)
+Average annual carbon flux from trees (2001-2021) per hectare of city area (Mg CO2e/ha). 
+
+Same as Cities4Forests indicator [GRE-5.2](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-52-climate-change-impact-of-trees).
