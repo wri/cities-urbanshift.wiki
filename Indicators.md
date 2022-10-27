@@ -18,7 +18,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Biodiversity | BIO-6 | Change in number of arthropods | SICB-6 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/species-count-estimates/get_GBIF_data_estimate_speciescounts.ipynb)|
 | Land protection and restoration | LND-1 | Permeable areas | SICB-10 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-1.ipynb)|
 | Land protection and restoration | LND-2 | Tree cover | SICB-11; SDG 15.1.1 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/compute-indicator-LND-2-percent-tree-cover.ipynb)|
-| Land protection and restoration | LND-3 | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | | [link to notebook]|
+| Land protection and restoration | LND-3 | Change in vegetation and water cover | SDG 6.6.1 | | [link to notebook]|
 | Land protection and restoration | LND-4 | Proportion of natural areas restored | SICB-7A | | [link to notebook]|
 | Land protection and restoration | LND-5 | Number of habitat types restored | SICB-7B | | [link to notebook]|
 | Land protection and restoration | LND-6 | Protected areas | SICB-8 | | [link to notebook](https://github.com/wri/cities-urbanshift/blob/biodiv/baseline-indicators/biodiversity/scripts/compute-LND-6.ipynb)|
@@ -122,10 +122,13 @@ Trees provide numerous services to cities: they provide cooling, improve air qua
 #### Methods
 This indicator calculated is based on tree canopy cover data from [Trees in Mosaic Landscapes](https://doi.org/10.1080/01431161.2020.1841324). The trees included may be planted or naturally occurring. The formula is: (Land area under tree canopy) ÷ (Total terrestrial area of the city). This indicator differs from Cities4Forests indicator [GRE 1.4](https://github.com/wri/cities-cities4forests-indicators/wiki/Indicators#gre-14-tree-cover) in three ways: it is calculating the mean tree cover (rather than the percent of pixels with any tree cover), it is calculated over the entire area of interest (not just builtup areas within it), and it counts the areas with tree cover (rather than those without). 
 
-### LND-3: Trends of vegetation and water cover
+### LND-3: Change in vegetation and water cover
 #### Definition 
+Net increase/decrease in area of vegetation and water cover between 2016 and 2021 as percent of 2016 area with vegetation and water cover  
 #### Importance
+Vegetation and water cover provide many ecosystem services to cities, including groundwater accumulation, flood management and temperature moderation. They are also critical prerequisites to habitat. 
 #### Methods
+
 
 ### LND-4: Proportion of natural areas restored
 #### Definition 
