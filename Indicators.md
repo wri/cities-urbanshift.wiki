@@ -61,7 +61,7 @@ In general, contiguous habitat benefits biodiversity better than habitat that is
 #### Methods
 The method involves a two-step process: calculating the effective mesh size, followed by coherence that will normalize for the size of the city.
 Step 1: calculate the effective mesh size (EMS):
-EMS = 1/ Atotal (A2G1+A2G1+A2G1+...+A2Gn)
+EMS = 1/ A<sub>total</sub> (A<sub>G1</sub><sup>2</sup>+A2G1+A2G1+...+A2Gn)
 Where:
 Atotal is the total area of all natural areas
 AG1 to AGn are the sizes of each group of connected patches of natural area that are distinct from each other
