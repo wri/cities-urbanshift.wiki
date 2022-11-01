@@ -61,7 +61,7 @@ In general, contiguous habitat benefits biodiversity better than habitat that is
 #### Methods
 The method involves a two-step process: calculating the effective mesh size, followed by coherence that will normalize for the size of the city.
 Step 1: calculate the effective mesh size (EMS):
-EMS = 1/ A<sub>total</sub><sup>2</sup> (A<sub>G1</sub><sup>2</sup>+A<sub>G2</sub><sup>2</sup>+...+A<sub>Gn</sub><sup>2</sup>)
+EMS = 1 / A<sub>total</sub> (A<sub>G1</sub><sup>2</sup>+A<sub>G2</sub><sup>2</sup>+...+A<sub>Gn</sub><sup>2</sup>)
 Where:
 Atotal is the total area of all natural areas
 A<sub>G1</sub> to A<sub>Gn</sub> are the sizes of each group of connected patches of natural area that are distinct from each other
@@ -69,7 +69,7 @@ n is the total number of groups of connected patches of natural area.
 A<sub>G1</sub> to A<sub>Gn</sub> may consist of areas that are the sum of two or more smaller patches which are connected. In general, patches are considered as connected if they are less than 100m apart. This equation was derived from [Deslauriers et al. (2018)](https://www.sciencedirect.com/science/article/pii/S1470160X17300912).
 
 Step 2: calculate the coherence:
-Coherence = EffectiveMeshSize / Atotal
+Coherence = EMS / A<sub>total</sub>
 We calculated this indicator using the [UMD GLAD Landsat Analysis Ready](https://www.frontiersin.org/articles/10.3389/frsen.2022.856903/abstract) land cover classification map. We included as natural area all land classified as trees, shrubland, grassland, herbaceous wetland, mangrove, or moss and lichen.
 
 ### BIO-3: Biodiversity in built-up areas (birds)
